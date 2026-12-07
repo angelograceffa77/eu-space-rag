@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "generation": "2026-12-03T10-55-19-914Z",
-  "asOf": "2026-12-03T10:55:19.914Z",
+  "generation": "2026-12-07T10-42-01-334Z",
+  "asOf": "2026-12-07T10:42:01.334Z",
   "status": "partial_source_coverage",
   "summary": {
     "openFunding": 26,
     "awaitingRecheck": 15,
-    "historicalTransitions": 1,
+    "historicalTransitions": 0,
     "contextProjects": 5,
     "byFunder": {
       "European Cybersecurity Competence Centre": 3,
@@ -23,62 +23,56 @@
       "file": "open-funding.part-0001.jsonl",
       "records": 4,
       "bytes": 485799,
-      "sha256": "8df64e1d8b64cc361ed0a8780dc51457d9cf98b69cfcbd46761d432e4fb01c36"
+      "sha256": "f59dc420081495bc761635d116004a299f0d028cdcfb974257aba59ddfb8eeba"
     },
     {
       "file": "open-funding.part-0002.jsonl",
       "records": 3,
       "bytes": 405642,
-      "sha256": "e5670fa80a703dce682f602e04c7cac367adc21915887eac7e4bec23feee5d37"
+      "sha256": "eb0b2e7882f0fc2331c4072a5896efed5da2cf2e4886820a3552f2bee81b0812"
     },
     {
       "file": "open-funding.part-0003.jsonl",
-      "records": 4,
-      "bytes": 504211,
-      "sha256": "8310ab6f525e44336b80f0ee943bad294684cbb05b2b2234f0c2de853f39de0e"
+      "records": 5,
+      "bytes": 518195,
+      "sha256": "16ec3fdc08298656d01e5f13a98f43d8317a5d6fb8ecd6f448a97ec72a237d83"
     },
     {
       "file": "open-funding.part-0004.jsonl",
       "records": 14,
-      "bytes": 413235,
-      "sha256": "00a6ffff8e6f31b15f89752833b0bad5c6c7f8ed765b16179b38a45e7c8eb04c"
-    },
-    {
-      "file": "open-funding.part-0005.jsonl",
-      "records": 1,
-      "bytes": 123068,
-      "sha256": "8e6b4403e455572800be244ed3174ac321f6cbe460e745d1b264fd58a046a950"
+      "bytes": 522317,
+      "sha256": "b4f9f250838d6033127cc97415d872f9a46c64359ee9dd0d1094d6406cbf1c4e"
     },
     {
       "file": "awaiting-recheck.part-0001.jsonl",
       "records": 11,
-      "bytes": 387267,
-      "sha256": "783ec7770ccd4580a4de1f40a870940a8a0ac705dd3fca8818a38af873f8994c"
+      "bytes": 387275,
+      "sha256": "0050bc41a56e8a7f0d390b6afac24c69a9335c67bd3382a8a386f36b35fb5f93"
     },
     {
       "file": "awaiting-recheck.part-0002.jsonl",
       "records": 3,
-      "bytes": 479192,
-      "sha256": "11c8ecd8350fafc0871066530b3b2cc6d0805f135a1b66119971ec0db5b9541e"
+      "bytes": 479198,
+      "sha256": "ffe5ccae6d38b4ef2a54641e3be1dd9f648982944d653c0fc3c20f614868d259"
     },
     {
       "file": "awaiting-recheck.part-0003.jsonl",
       "records": 1,
       "bytes": 122246,
-      "sha256": "6d3691ed6296d1c5c0821aa1950d7d6b4767d04ea0b926f71072bcd6bcf9f0e1"
+      "sha256": "58e38350345f75512452122abf7f5464f22ca888b04600d49b7283ced441ee8f"
     },
     {
       "file": "project-context.part-0001.jsonl",
       "records": 5,
       "bytes": 116439,
-      "sha256": "4b5f15ced50f9e80c8eb06339e8f2fc2d1d6622facad4b0decfb57f666f568f6"
+      "sha256": "609587b7a217e78cd1689053b033881b49db122bb5f99e2c8648381a5abfa5dc"
     }
   ],
   "companyCatalog": {
     "verifiedIdentityProfiles": 1,
     "verifiedAwardLinks": 10,
     "profilesWithSourceDescriptionCapabilities": 9046,
-    "enrichedProfiles": 604,
+    "enrichedProfiles": 612,
     "staleEnrichmentProfiles": 16,
     "inputRows": 19882,
     "profiles": 19881,
@@ -87,9 +81,9 @@
     "profilesWithMultipleSourceVariants": 0
   },
   "sourceCollection": {
-    "runRoot": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\funding data\\01_Daily-Update\\Runs\\2026-12-03T10-40-10-980Z",
+    "runRoot": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\funding data\\01_Daily-Update\\Runs\\2026-12-07T10-27-02-455Z",
     "status": "complete",
-    "records": 1225,
+    "records": 1235,
     "conflictingIdentities": [
       "eu-ft:topic:ERASMUS-EDU-2022-ECHE-CERT-FP"
     ]
@@ -111,7 +105,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\EUSPA\\Collection-Runs\\2026-12-03T10-40-10-980Z\\EUSPA-Horizon\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\EUSPA\\Collection-Runs\\2026-12-07T10-27-02-455Z\\EUSPA-Horizon\\manifest.json"
     },
     {
       "id": "EUSPA-Startups",
@@ -129,7 +123,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\EUSPA\\Collection-Runs\\2026-12-03T10-40-10-980Z\\EUSPA-Startups\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\EUSPA\\Collection-Runs\\2026-12-07T10-27-02-455Z\\EUSPA-Startups\\manifest.json"
     },
     {
       "id": "CASSINI",
@@ -147,7 +141,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\DG-DEFIS-EUDIS\\CASSINI\\Collection-Runs\\2026-12-03T10-40-10-980Z\\CASSINI\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\DG-DEFIS-EUDIS\\CASSINI\\Collection-Runs\\2026-12-07T10-27-02-455Z\\CASSINI\\manifest.json"
     },
     {
       "id": "EUSPA-Undated-1",
@@ -165,7 +159,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\EUSPA\\Collection-Runs\\2026-12-03T10-40-10-980Z\\EUSPA-Undated-1\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\EUSPA\\Collection-Runs\\2026-12-07T10-27-02-455Z\\EUSPA-Undated-1\\manifest.json"
     },
     {
       "id": "EUSPA-Undated-0",
@@ -183,7 +177,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\EUSPA\\Collection-Runs\\2026-12-03T10-40-10-980Z\\EUSPA-Undated-0\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\EUSPA\\Collection-Runs\\2026-12-07T10-27-02-455Z\\EUSPA-Undated-0\\manifest.json"
     },
     {
       "id": "EDF",
@@ -201,7 +195,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\DG-DEFIS-EUDIS\\European-Defence-Fund\\Collection-Runs\\2026-12-03T10-40-10-980Z\\EDF\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\DG-DEFIS-EUDIS\\European-Defence-Fund\\Collection-Runs\\2026-12-07T10-27-02-455Z\\EDF\\manifest.json"
     },
     {
       "id": "EUDIS",
@@ -209,13 +203,8 @@
       "rootUrl": "https://eudis.europa.eu/index_en",
       "status": "partial",
       "scope": "Registered official route and linked calls/documents; not exhaustive programme coverage",
-      "pages": 7,
-      "errors": [
-        {
-          "url": "https://defence-industry-space.ec.europa.eu/system/files/2026-11/D-STORM_factsheet.pdf",
-          "error": "HTTP 429"
-        }
-      ],
+      "pages": 8,
+      "errors": [],
       "remaining": 0,
       "cap": 40,
       "topicIds": [],
@@ -224,7 +213,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\DG-DEFIS-EUDIS\\EUDIS\\Collection-Runs\\2026-12-03T10-40-10-980Z\\EUDIS\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\DG-DEFIS-EUDIS\\EUDIS\\Collection-Runs\\2026-12-07T10-27-02-455Z\\EUDIS\\manifest.json"
     },
     {
       "id": "EUDIS-SME",
@@ -242,7 +231,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\DG-DEFIS-EUDIS\\EUDIS\\Collection-Runs\\2026-12-03T10-40-10-980Z\\EUDIS-SME\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\DG-DEFIS-EUDIS\\EUDIS\\Collection-Runs\\2026-12-07T10-27-02-455Z\\EUDIS-SME\\manifest.json"
     },
     {
       "id": "EUDIS-Spin-in",
@@ -250,8 +239,13 @@
       "rootUrl": "https://eudis.europa.eu/eudis-tracks/spin-calls_en",
       "status": "partial",
       "scope": "Registered official route and linked calls/documents; not exhaustive programme coverage",
-      "pages": 8,
-      "errors": [],
+      "pages": 7,
+      "errors": [
+        {
+          "url": "https://defence-industry-space.ec.europa.eu/document/download/712cd5bf-beb5-4ced-8386-fa84b68f8b3d_en?filename=FACTSHEET_EDF_2025_DA_SI_SPACE_3OS_101304654_ASIMOV.pdf",
+          "error": "HTTP 429"
+        }
+      ],
       "remaining": 0,
       "cap": 40,
       "topicIds": [],
@@ -260,7 +254,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\DG-DEFIS-EUDIS\\EUDIS\\Collection-Runs\\2026-12-03T10-40-10-980Z\\EUDIS-Spin-in\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\DG-DEFIS-EUDIS\\EUDIS\\Collection-Runs\\2026-12-07T10-27-02-455Z\\EUDIS-Spin-in\\manifest.json"
     },
     {
       "id": "CINEA",
@@ -268,27 +262,32 @@
       "rootUrl": "https://cinea.ec.europa.eu/life-calls-proposals-2026_en",
       "status": "partial",
       "scope": "Registered official route and linked calls/documents; not exhaustive programme coverage",
-      "pages": 6,
+      "pages": 4,
       "errors": [
         {
-          "url": "https://cinea.ec.europa.eu/programmes/life/life-calls-proposals/2019-life-calls-proposals_en",
+          "url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/climate-governance-and-information-0_en",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/framework-partnership-agreements-fpa-og-0_en",
+          "error": "HTTP 429"
+        },
+        {
+          "url": "https://cinea.ec.europa.eu/funding-opportunities/calls-proposals/specific-operating-grant-agreements-sga-og-non-governmental-organisations_en",
           "error": "HTTP 429"
         }
       ],
       "remaining": 0,
       "cap": 40,
       "topicIds": [
-        "LIFE-2026-SAP-ENV-ENVIRONMENT ",
-        "LIFE-2026-SAP-CLIMA-GOV ",
-        "LIFE-2026-NGO-OG-FPA ",
-        "LIFE-2026-NGO-OG-SGA "
+        "LIFE-2026-SAP-ENV-ENVIRONMENT "
       ],
       "limitations": [
         "Access-restricted and unlinked calls remain outside coverage.",
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\Sectoral-Portals\\CINEA\\Collection-Runs\\2026-12-03T10-40-10-980Z\\CINEA\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\Sectoral-Portals\\CINEA\\Collection-Runs\\2026-12-07T10-27-02-455Z\\CINEA\\manifest.json"
     },
     {
       "id": "EIC",
@@ -296,34 +295,10 @@
       "rootUrl": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
       "status": "partial",
       "scope": "Registered official route and linked calls/documents; not exhaustive programme coverage",
-      "pages": 26,
+      "pages": 32,
       "errors": [
         {
-          "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator/eic-accelerator-challenges-2027/climate-neutral-and-smart-cities_en",
-          "error": "HTTP 429"
-        },
-        {
-          "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator/eic-accelerator-challenges-2027/alternative-concepts-and-key-enabling-technologies-fusion-power-plants-background-and-scope_en",
-          "error": "HTTP 429"
-        },
-        {
-          "url": "https://eic.ec.europa.eu/eic-funding-opportunities/business-acceleration-services/eic-ecosystem-partnerships-and-co-investment-support-programme_en",
-          "error": "HTTP 429"
-        },
-        {
           "url": "https://eic.ec.europa.eu/eic-funding-opportunities/business-acceleration-services/eic-scaling-club_en",
-          "error": "HTTP 429"
-        },
-        {
-          "url": "https://eic.ec.europa.eu/eic-funding-opportunities/bas/eic-global-business-expansion-programme_en",
-          "error": "HTTP 429"
-        },
-        {
-          "url": "https://eic.ec.europa.eu/eic-funding-opportunities/bas-0/bas-impacts_en",
-          "error": "HTTP 429"
-        },
-        {
-          "url": "https://eic.ec.europa.eu/eic-funding-opportunities/bas-0/work-us_en",
           "error": "HTTP 429"
         },
         {
@@ -343,7 +318,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\Sectoral-Portals\\EIC\\Collection-Runs\\2026-12-03T10-40-10-980Z\\EIC\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\Sectoral-Portals\\EIC\\Collection-Runs\\2026-12-07T10-27-02-455Z\\EIC\\manifest.json"
     },
     {
       "id": "EIC-Challenges",
@@ -351,18 +326,14 @@
       "rootUrl": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator/eic-accelerator-challenges-2026_en",
       "status": "partial",
       "scope": "Registered official route and linked calls/documents; not exhaustive programme coverage",
-      "pages": 5,
+      "pages": 6,
       "errors": [
         {
-          "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator/eic-accelerator-challenges-2026/alternative-concepts-and-key-enabling-technologies-fusion-power-plants_en",
-          "error": "HTTP 429"
+          "url": "https://eic.ec.europa.eu/events/online-info-day-eic-work-programme-2026-accelerator-challenges-2025-11-14_en",
+          "error": "HTTP 403 https://eic.ec.europa.eu/events/online-info-day-eic-work-programme-2026-accelerator-challenges-2025-11-14_en"
         },
         {
           "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator/eic-accelerator-challenges-2026/biotech-regenerating-agricultural-soils_en",
-          "error": "HTTP 429"
-        },
-        {
-          "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator/eic-accelerator-challenges-2026/boosting-european-critical-raw-materials-value-chain_en",
           "error": "HTTP 429"
         }
       ],
@@ -374,7 +345,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\Sectoral-Portals\\EIC\\Collection-Runs\\2026-12-03T10-40-10-980Z\\EIC-Challenges\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\Sectoral-Portals\\EIC\\Collection-Runs\\2026-12-07T10-27-02-455Z\\EIC-Challenges\\manifest.json"
     },
     {
       "id": "DG-CONNECT",
@@ -392,7 +363,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\Sectoral-Portals\\DG-CONNECT\\Collection-Runs\\2026-12-03T10-40-10-980Z\\DG-CONNECT\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\Sectoral-Portals\\DG-CONNECT\\Collection-Runs\\2026-12-07T10-27-02-455Z\\DG-CONNECT\\manifest.json"
     },
     {
       "id": "Interreg",
@@ -410,7 +381,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\Sectoral-Portals\\Interreg\\Collection-Runs\\2026-12-03T10-40-10-980Z\\Interreg\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\Sectoral-Portals\\Interreg\\Collection-Runs\\2026-12-07T10-27-02-455Z\\Interreg\\manifest.json"
     },
     {
       "id": "CORDIS-PROTEUS",
@@ -430,7 +401,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\CORDIS\\Collection-Runs\\2026-12-03T10-40-10-980Z\\CORDIS-PROTEUS\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\CORDIS\\Collection-Runs\\2026-12-07T10-27-02-455Z\\CORDIS-PROTEUS\\manifest.json"
     },
     {
       "id": "CORDIS-COMUNIDAD",
@@ -450,7 +421,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\CORDIS\\Collection-Runs\\2026-12-03T10-40-10-980Z\\CORDIS-COMUNIDAD\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\CORDIS\\Collection-Runs\\2026-12-07T10-27-02-455Z\\CORDIS-COMUNIDAD\\manifest.json"
     },
     {
       "id": "CORDIS-CURE",
@@ -470,7 +441,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\CORDIS\\Collection-Runs\\2026-12-03T10-40-10-980Z\\CORDIS-CURE\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\CORDIS\\Collection-Runs\\2026-12-07T10-27-02-455Z\\CORDIS-CURE\\manifest.json"
     },
     {
       "id": "EIT",
@@ -488,12 +459,12 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\Sectoral-Portals\\EIT\\Collection-Runs\\2026-12-03T10-40-10-980Z\\EIT\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\Sectoral-Portals\\EIT\\Collection-Runs\\2026-12-07T10-27-02-455Z\\EIT\\manifest.json"
     },
     {
       "id": "ESA-STAR-issued-CFP",
       "status": "complete_public_issued_cfp_traversal",
-      "total": 109,
+      "total": 110,
       "error": null,
       "limitations": [
         "Issued status alone is insufficient. Funding purpose must pass bound review and closing/opening checks.",
@@ -509,7 +480,7 @@
       "errors": [],
       "remaining": 0,
       "scope": "Registered official programme pages and linked calls; no historical backfill",
-      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Applications\\Collection-Runs\\2026-12-03T10-40-10-980Z\\e608898be2\\manifest.json"
+      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Applications\\Collection-Runs\\2026-12-07T10-27-02-455Z\\e608898be2\\manifest.json"
     },
     {
       "group": "ARTES",
@@ -519,17 +490,17 @@
       "errors": [],
       "remaining": 0,
       "scope": "Registered official programme pages and linked calls; no historical backfill",
-      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\ARTES\\Collection-Runs\\2026-12-03T10-40-10-980Z\\70166f7d54\\manifest.json"
+      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\ARTES\\Collection-Runs\\2026-12-07T10-27-02-455Z\\70166f7d54\\manifest.json"
     },
     {
       "group": "NAVISP",
       "rootUrl": "https://navisp.esa.int/opportunity",
       "status": "partial",
-      "pages": 13,
+      "pages": 12,
       "errors": [],
       "remaining": 0,
       "scope": "Registered official programme pages and linked calls; no historical backfill",
-      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\NAVISP\\Collection-Runs\\2026-12-03T10-40-10-980Z\\07dad2ae51\\manifest.json"
+      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\NAVISP\\Collection-Runs\\2026-12-07T10-27-02-455Z\\07dad2ae51\\manifest.json"
     },
     {
       "group": "Technology-Programmes",
@@ -539,7 +510,7 @@
       "errors": [],
       "remaining": 0,
       "scope": "Registered official programme pages and linked calls; no historical backfill",
-      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Technology-Programmes\\Collection-Runs\\2026-12-03T10-40-10-980Z\\131755fd28\\manifest.json"
+      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Technology-Programmes\\Collection-Runs\\2026-12-07T10-27-02-455Z\\131755fd28\\manifest.json"
     },
     {
       "group": "Technology-Programmes",
@@ -549,7 +520,7 @@
       "errors": [],
       "remaining": 0,
       "scope": "Registered official programme pages and linked calls; no historical backfill",
-      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Technology-Programmes\\Collection-Runs\\2026-12-03T10-40-10-980Z\\f523731ccd\\manifest.json"
+      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Technology-Programmes\\Collection-Runs\\2026-12-07T10-27-02-455Z\\f523731ccd\\manifest.json"
     },
     {
       "group": "Other-ESA-Programmes",
@@ -564,7 +535,7 @@
       ],
       "remaining": 0,
       "scope": "Registered official programme pages and linked calls; no historical backfill",
-      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Other-ESA-Programmes\\Collection-Runs\\2026-12-03T10-40-10-980Z\\aebfb0a19d\\manifest.json"
+      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Other-ESA-Programmes\\Collection-Runs\\2026-12-07T10-27-02-455Z\\aebfb0a19d\\manifest.json"
     },
     {
       "group": "Other-ESA-Programmes",
@@ -574,7 +545,7 @@
       "errors": [],
       "remaining": 0,
       "scope": "Registered official programme pages and linked calls; no historical backfill",
-      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Other-ESA-Programmes\\Collection-Runs\\2026-12-03T10-40-10-980Z\\1aba378a96\\manifest.json"
+      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Other-ESA-Programmes\\Collection-Runs\\2026-12-07T10-27-02-455Z\\1aba378a96\\manifest.json"
     },
     {
       "group": "Other-ESA-Programmes",
@@ -584,7 +555,7 @@
       "errors": [],
       "remaining": 0,
       "scope": "Registered official programme pages and linked calls; no historical backfill",
-      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Other-ESA-Programmes\\Collection-Runs\\2026-12-03T10-40-10-980Z\\d79756b75f\\manifest.json"
+      "manifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Other-ESA-Programmes\\Collection-Runs\\2026-12-07T10-27-02-455Z\\d79756b75f\\manifest.json"
     },
     {
       "group": "Business-Incubation-Centres",
@@ -595,10 +566,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -618,10 +589,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -641,10 +612,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -664,10 +635,10 @@
       "errors": [],
       "remaining": 3,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -683,14 +654,14 @@
       "centre": "ESA BIC Estonia",
       "rootUrl": "https://www.esabic.ee/",
       "status": "partial",
-      "pages": 2,
+      "pages": 3,
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -710,10 +681,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -733,10 +704,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -756,10 +727,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -779,10 +750,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -802,10 +773,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -826,10 +797,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -851,10 +822,10 @@
           "url": "https://www.esa-bic.de/%22%3Ewww.esa-bic.de%3C/a%3E%3C/p",
           "status": 404,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\e3cf8f063d177639cc8e00b82fa8424c467da09bee1625d430e66a833d216c96-1796294687314.raw",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\e3cf8f063d177639cc8e00b82fa8424c467da09bee1625d430e66a833d216c96-1796639414485.raw",
             "sha256": "ad4db79233393eeb71c9589a15920a459a160b1e2450f3f1b9672b61cfb71a54",
             "bytes": 117699,
-            "checkedAt": "2026-12-03T10:44:47.315Z",
+            "checkedAt": "2026-12-07T10:30:14.486Z",
             "url": "https://www.esa-bic.de/%22%3Ewww.esa-bic.de%3C/a%3E%3C/p",
             "httpStatus": 404
           }
@@ -862,10 +833,10 @@
       ],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -887,10 +858,10 @@
           "url": "https://www.esa-bic.de/%22%3Ewww.esa-bic.de%3C/a%3E%3C/p",
           "status": 404,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\e3cf8f063d177639cc8e00b82fa8424c467da09bee1625d430e66a833d216c96-1796294687338.raw",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\e3cf8f063d177639cc8e00b82fa8424c467da09bee1625d430e66a833d216c96-1796639414516.raw",
             "sha256": "ad4db79233393eeb71c9589a15920a459a160b1e2450f3f1b9672b61cfb71a54",
             "bytes": 117699,
-            "checkedAt": "2026-12-03T10:44:47.339Z",
+            "checkedAt": "2026-12-07T10:30:14.517Z",
             "url": "https://www.esa-bic.de/%22%3Ewww.esa-bic.de%3C/a%3E%3C/p",
             "httpStatus": 404
           }
@@ -898,10 +869,10 @@
       ],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -923,10 +894,10 @@
           "url": "https://www.esa-bic.gr/&nbsp",
           "status": 404,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\6e4961a161322334437a8a848dd7166ca780081f7ea2c9ac03a0c730063deb18-1796294691264.raw",
-            "sha256": "122325ce43963f3b41973a8a766a100fe5406f01db51bb0f3506de0ee3740911",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\6e4961a161322334437a8a848dd7166ca780081f7ea2c9ac03a0c730063deb18-1796639419676.raw",
+            "sha256": "ed6deb02484427b418dc807d17222883a5a892ecdd97e8a50a41faa9e70336d0",
             "bytes": 125066,
-            "checkedAt": "2026-12-03T10:44:51.266Z",
+            "checkedAt": "2026-12-07T10:30:19.678Z",
             "url": "https://esa-bic.gr/&nbsp",
             "httpStatus": 404
           }
@@ -934,10 +905,10 @@
       ],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -957,10 +928,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -982,10 +953,10 @@
           "url": "https://www.esaspacesolutions.ie/",
           "status": 403,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\5346427864f34b45b5f6505b7a691cd335b8557c4ae31c42b077128741997f15-1796294700839.raw",
-            "sha256": "d259bd61395ed039e0e9439da6a1d7b33b690f995504b5c76c39aaf803046828",
-            "bytes": 5446,
-            "checkedAt": "2026-12-03T10:45:00.841Z",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\5346427864f34b45b5f6505b7a691cd335b8557c4ae31c42b077128741997f15-1796639429867.raw",
+            "sha256": "48dbab51a8699edf84bbd9c038823c8fa4bfa08a34d78afe787b399c8b828e93",
+            "bytes": 5202,
+            "checkedAt": "2026-12-07T10:30:29.868Z",
             "url": "https://www.esaspacesolutions.ie/",
             "httpStatus": 403
           }
@@ -993,10 +964,10 @@
       ],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1016,10 +987,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1039,10 +1010,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1064,10 +1035,10 @@
           "url": "https://www.esabic-milan.it/&nbsp",
           "status": 404,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\6cad0b591b5e2afcbc935eaf0b7564f47c9b1c49757d73b2c526816bfb5aca79-1796294703603.raw",
-            "sha256": "cdfaaabf0f4d95771be18100b412f847e5ab9db5398b4b7f7525030cfab7173b",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\6cad0b591b5e2afcbc935eaf0b7564f47c9b1c49757d73b2c526816bfb5aca79-1796639434278.raw",
+            "sha256": "4d833c14a238d399c28b0f315ebcf571249c2423f1569eda4cc8f4cf56a6f0e4",
             "bytes": 99717,
-            "checkedAt": "2026-12-03T10:45:03.608Z",
+            "checkedAt": "2026-12-07T10:30:34.281Z",
             "url": "https://esabic-milan.it/&nbsp",
             "httpStatus": 404
           }
@@ -1075,10 +1046,10 @@
       ],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1098,10 +1069,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1121,10 +1092,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1145,10 +1116,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1168,10 +1139,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1191,10 +1162,10 @@
       "errors": [],
       "remaining": 1,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1216,10 +1187,10 @@
           "url": "https://www.esabic.no/&nbsp",
           "status": 404,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\c7a3dc7e7706a23895a6a5b66d21c14dff2fae11573f3e16260ae911897fc1c8-1796294723825.raw",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\c7a3dc7e7706a23895a6a5b66d21c14dff2fae11573f3e16260ae911897fc1c8-1796639455152.raw",
             "sha256": "e7bd659088449b0f8d28330d893a9523b43d8f661808f2383eca18d7916da3ba",
             "bytes": 181,
-            "checkedAt": "2026-12-03T10:45:23.827Z",
+            "checkedAt": "2026-12-07T10:30:55.153Z",
             "url": "https://www.esabic.no/&nbsp",
             "httpStatus": 404
           }
@@ -1227,10 +1198,10 @@
       ],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1250,10 +1221,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1273,10 +1244,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1297,10 +1268,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1320,10 +1291,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1343,10 +1314,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1366,10 +1337,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1389,10 +1360,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1412,10 +1383,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1435,10 +1406,10 @@
       "errors": [],
       "remaining": 0,
       "directoryEvidence": {
-        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-03T10-40-10-980Z\\directory-1796294672535.html",
+        "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Space-Agency\\Business-Incubation-Centres\\Collection-Runs\\2026-12-07T10-27-02-455Z\\directory-1796639399994.html",
         "sha256": "932d8f51dead6567fb7a4e9105b07ebcf348c0e97ca5f93f5c925270a210886f",
         "bytes": 96339,
-        "checkedAt": "2026-12-03T10:44:32.537Z",
+        "checkedAt": "2026-12-07T10:29:59.996Z",
         "url": "https://access.esa.int/about-access/about-scale-up/business-incubation-centres",
         "httpStatus": 200
       },
@@ -1470,7 +1441,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\EUREKA\\Collection-Runs\\2026-12-03T10-40-10-980Z\\EUREKA\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\EUREKA\\Collection-Runs\\2026-12-07T10-27-02-455Z\\EUREKA\\manifest.json"
     },
     {
       "id": "EUMETSAT",
@@ -1488,7 +1459,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\EUMETSAT\\Collection-Runs\\2026-12-03T10-40-10-980Z\\EUMETSAT\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\EUMETSAT\\Collection-Runs\\2026-12-07T10-27-02-455Z\\EUMETSAT\\manifest.json"
     },
     {
       "id": "NATO-DIANA",
@@ -1506,7 +1477,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\NATO-DIANA\\Collection-Runs\\2026-12-03T10-40-10-980Z\\NATO-DIANA\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\NATO-DIANA\\Collection-Runs\\2026-12-07T10-27-02-455Z\\NATO-DIANA\\manifest.json"
     },
     {
       "id": "ECMWF",
@@ -1524,7 +1495,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\ECMWF\\Collection-Runs\\2026-12-03T10-40-10-980Z\\ECMWF\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\ECMWF\\Collection-Runs\\2026-12-07T10-27-02-455Z\\ECMWF\\manifest.json"
     },
     {
       "id": "ECMWF-C3S",
@@ -1542,7 +1513,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\ECMWF\\Collection-Runs\\2026-12-03T10-40-10-980Z\\ECMWF-C3S\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\ECMWF\\Collection-Runs\\2026-12-07T10-27-02-455Z\\ECMWF-C3S\\manifest.json"
     },
     {
       "id": "NATO-SPS",
@@ -1560,7 +1531,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\Other-Organizations\\NATO-SPS\\Collection-Runs\\2026-12-03T10-40-10-980Z\\NATO-SPS\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\Other-Organizations\\NATO-SPS\\Collection-Runs\\2026-12-07T10-27-02-455Z\\NATO-SPS\\manifest.json"
     },
     {
       "id": "NATO-SPS-Current-Call",
@@ -1583,7 +1554,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\Other-Organizations\\NATO-SPS\\Collection-Runs\\2026-12-03T10-40-10-980Z\\NATO-SPS-Current-Call\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\Other-Organizations\\NATO-SPS\\Collection-Runs\\2026-12-07T10-27-02-455Z\\NATO-SPS-Current-Call\\manifest.json"
     },
     {
       "id": "EUMETSAT-call-announcement",
@@ -1601,7 +1572,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\EUMETSAT\\Collection-Runs\\2026-12-03T10-40-10-980Z\\EUMETSAT-call-announcement\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\EUMETSAT\\Collection-Runs\\2026-12-07T10-27-02-455Z\\EUMETSAT-call-announcement\\manifest.json"
     },
     {
       "id": "EUMETSAT-news",
@@ -1619,7 +1590,7 @@
         "Page access and funding keywords do not establish open application status.",
         "Documents and ambiguous rolling or multistage access require evidence-bound review."
       ],
-      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\EUMETSAT\\Collection-Runs\\2026-12-03T10-40-10-980Z\\EUMETSAT-news\\manifest.json"
+      "evidenceManifest": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\Other-International-Organizations\\EUMETSAT\\Collection-Runs\\2026-12-07T10-27-02-455Z\\EUMETSAT-news\\manifest.json"
     },
     {
       "id": "Austria-1",
@@ -1627,7 +1598,7 @@
       "url": "https://www.ffg.at/asap-dzoe-2026",
       "status": "partial",
       "pages": 14,
-      "remaining": 68,
+      "remaining": 69,
       "errors": [],
       "cap": 14,
       "scope": "Registered national and agency routes; regional and defence/downstream coverage is partial",
@@ -1643,7 +1614,7 @@
       "url": "https://www.ffg.at/foerderungen",
       "status": "partial",
       "pages": 14,
-      "remaining": 128,
+      "remaining": 127,
       "errors": [],
       "cap": 14,
       "scope": "Registered national and agency routes; regional and defence/downstream coverage is partial",
@@ -1713,10 +1684,10 @@
           "url": "https://www.vlaio.be/en/subsidies-financing",
           "status": 403,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Belgium\\Collection-Runs\\2026-12-03T10-40-10-980Z\\fb6d0749fde8a47c08b7efb0385b5bf358b8ce138b5dfd8071c3d08f5b3a72ac-1796294828691.raw",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Belgium\\Collection-Runs\\2026-12-07T10-27-02-455Z\\fb6d0749fde8a47c08b7efb0385b5bf358b8ce138b5dfd8071c3d08f5b3a72ac-1796639558529.raw",
             "sha256": "7dfdc55e6d40ece0d594f592301bdaa43a642fc756800dd9d9416c790c184691",
             "bytes": 2866,
-            "checkedAt": "2026-12-03T10:47:08.691Z",
+            "checkedAt": "2026-12-07T10:32:38.529Z",
             "url": "https://www.vlaio.be/en/subsidies-financing",
             "httpStatus": 403
           }
@@ -1742,10 +1713,10 @@
           "url": "https://eo.belspo.be/en/stereo-in-action/calls",
           "status": 404,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Belgium\\Collection-Runs\\2026-12-03T10-40-10-980Z\\7470bfa88280aea79701f0d4e67fdc95673c2a11ae808d64d3f1696a85f863ce-1796294830436.raw",
-            "sha256": "cff17e8a0fabab5a24d51bae9b71d64b5c527548ecbffdd38671f8596b44da27",
-            "bytes": 42677,
-            "checkedAt": "2026-12-03T10:47:10.438Z",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Belgium\\Collection-Runs\\2026-12-07T10-27-02-455Z\\7470bfa88280aea79701f0d4e67fdc95673c2a11ae808d64d3f1696a85f863ce-1796639560019.raw",
+            "sha256": "270ed866acfb4fded257c20a066fc3fac43ae0447c0a4a47d51835957acaeda6",
+            "bytes": 42678,
+            "checkedAt": "2026-12-07T10:32:40.020Z",
             "url": "https://eo.belspo.be/en/stereo-in-action/calls",
             "httpStatus": 404
           }
@@ -1764,7 +1735,7 @@
       "country": "Bulgaria",
       "url": "https://nif.government.bg/en",
       "status": "partial",
-      "pages": 8,
+      "pages": 7,
       "remaining": 0,
       "errors": [],
       "cap": 14,
@@ -1787,10 +1758,10 @@
           "url": "https://www.fni.bg/?q=node/10",
           "status": 404,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Bulgaria\\Collection-Runs\\2026-12-03T10-40-10-980Z\\c8509d8bcebd7f0d2824d76e60441b8eb8a5a25651869e02f6a6413a2277b764-1796294832318.raw",
-            "sha256": "c3d490b82530e5e9374e9d79d78381105184e611ae117929bf8644e0490807d6",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Bulgaria\\Collection-Runs\\2026-12-07T10-27-02-455Z\\c8509d8bcebd7f0d2824d76e60441b8eb8a5a25651869e02f6a6413a2277b764-1796639561848.raw",
+            "sha256": "9892e7a7c957096ba899a6bc8f0d2848a1b11d19185181b06ca0776c44bfd2a5",
             "bytes": 22078,
-            "checkedAt": "2026-12-03T10:47:12.319Z",
+            "checkedAt": "2026-12-07T10:32:41.849Z",
             "url": "https://www.fni.bg/?q=node/10",
             "httpStatus": 404
           }
@@ -1810,7 +1781,7 @@
       "url": "https://hamagbicro.hr/",
       "status": "partial",
       "pages": 14,
-      "remaining": 101,
+      "remaining": 79,
       "errors": [],
       "cap": 14,
       "scope": "Registered national and agency routes; regional and defence/downstream coverage is partial",
@@ -1889,7 +1860,7 @@
       "country": "Cyprus",
       "url": "https://www.fundingprogrammesportal.gov.cy/",
       "status": "partial",
-      "pages": 8,
+      "pages": 9,
       "remaining": 0,
       "errors": [],
       "cap": 12,
@@ -1920,15 +1891,10 @@
       "id": "Czechia-2",
       "country": "Czechia",
       "url": "https://www.czechspaceportal.cz/",
-      "status": "failed",
-      "pages": 0,
-      "remaining": 0,
-      "errors": [
-        {
-          "url": "https://www.czechspaceportal.cz/",
-          "error": "Client network socket disconnected before secure TLS connection was established"
-        }
-      ],
+      "status": "partial",
+      "pages": 14,
+      "remaining": 103,
+      "errors": [],
       "cap": 14,
       "scope": "Registered national and agency routes; regional and defence/downstream coverage is partial",
       "limitations": [
@@ -1941,15 +1907,10 @@
       "id": "Czechia-3",
       "country": "Czechia",
       "url": "https://www.czechspaceportal.cz/category/aktuality/",
-      "status": "failed",
-      "pages": 0,
-      "remaining": 0,
-      "errors": [
-        {
-          "url": "https://www.czechspaceportal.cz/category/aktuality/",
-          "error": "Client network socket disconnected before secure TLS connection was established"
-        }
-      ],
+      "status": "partial",
+      "pages": 12,
+      "remaining": 8,
+      "errors": [],
       "cap": 12,
       "scope": "Registered national and agency routes; regional and defence/downstream coverage is partial",
       "limitations": [
@@ -2050,10 +2011,10 @@
           "url": "https://eis.ee/en/innovate-and-safeguard-your-business/space-estonia/company.link",
           "status": 404,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Estonia\\Collection-Runs\\2026-12-03T10-40-10-980Z\\84df9a1a8c6e432a1dfe7c51aced74ec5f7b6afee102885d9addec17dbd58ca0-1796294904143.raw",
-            "sha256": "d66dee660ff6f4ba49a09c43701de300db085035c1790fd06b2936d568debdfc",
-            "bytes": 120750,
-            "checkedAt": "2026-12-03T10:48:24.144Z",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Estonia\\Collection-Runs\\2026-12-07T10-27-02-455Z\\84df9a1a8c6e432a1dfe7c51aced74ec5f7b6afee102885d9addec17dbd58ca0-1796639683091.raw",
+            "sha256": "9190848e46374ed77dae80c5f2a400615806900c4cf42748eae8540c06c84b20",
+            "bytes": 120774,
+            "checkedAt": "2026-12-07T10:34:43.092Z",
             "url": "https://eis.ee/en/innovate-and-safeguard-your-business/space-estonia/company.link",
             "httpStatus": 404
           }
@@ -2105,7 +2066,7 @@
       "url": "https://www.aka.fi/en/research-funding/apply-for-funding/",
       "status": "partial",
       "pages": 14,
-      "remaining": 78,
+      "remaining": 79,
       "errors": [],
       "cap": 14,
       "scope": "Registered national and agency routes; regional and defence/downstream coverage is partial",
@@ -2143,10 +2104,10 @@
           "url": "https://www.bpifrance.fr/nos-appels-a-projets-concours",
           "status": 403,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\France\\Collection-Runs\\2026-12-03T10-40-10-980Z\\a2b5569474111c9043c78ebee2a73b91b76e3beb364860b6c649e86c15c862ad-1796294918885.raw",
-            "sha256": "8065a38acd92d5d929986155a3cf1149e888c726b46ffa734a7a81b511ac36a8",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\France\\Collection-Runs\\2026-12-07T10-27-02-455Z\\a2b5569474111c9043c78ebee2a73b91b76e3beb364860b6c649e86c15c862ad-1796639700343.raw",
+            "sha256": "731db99adf357c766d75228356737bb98b14f662fa51199e194342065a0d5e4c",
             "bytes": 919,
-            "checkedAt": "2026-12-03T10:48:38.886Z",
+            "checkedAt": "2026-12-07T10:35:00.344Z",
             "url": "https://www.bpifrance.fr/nos-appels-a-projets-concours",
             "httpStatus": 403
           }
@@ -2213,14 +2174,9 @@
       "country": "Germany",
       "url": "https://www.dlr.de/en/ar",
       "status": "partial",
-      "pages": 13,
+      "pages": 14,
       "remaining": 13,
-      "errors": [
-        {
-          "url": "https://www.dlr.de/en/ar/about-us/the-german-space-agency-at-dlr/der-deutsche-esa-astronaut-matthias-maurer-bei-seinem-ersten-aussenbordeinsatz/@@images/image-5568-56d7f1592ed606b9b504783089fd5d85.jpeg",
-          "error": "Maximum call stack size exceeded"
-        }
-      ],
+      "errors": [],
       "cap": 14,
       "scope": "Registered national and agency routes; regional and defence/downstream coverage is partial",
       "limitations": [
@@ -2234,9 +2190,22 @@
       "country": "Germany",
       "url": "https://www.foerderdatenbank.de/FDB/DE/Home/home.html",
       "status": "partial",
-      "pages": 6,
+      "pages": 5,
       "remaining": 0,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://www.foerderdatenbank.de/FDB/DE/Home/FDB/DE/Foerderprogramme/foerderprogramme.html",
+          "status": 404,
+          "evidence": {
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Germany\\Collection-Runs\\2026-12-07T10-27-02-455Z\\55fff0f443a96835a9d36f62492eb2b4f5ddacd8a0261ede8f86ce68bb2ec2ea-1796639734858.raw",
+            "sha256": "bb1e635a4b5dd77f9a2ae3204eeb3b8665af36e24485026b85051e4a5de90f2a",
+            "bytes": 19617,
+            "checkedAt": "2026-12-07T10:35:34.859Z",
+            "url": "https://www.foerderdatenbank.de/FDB/DE/Home/FDB/DE/Foerderprogramme/foerderprogramme.html",
+            "httpStatus": 404
+          }
+        }
+      ],
       "cap": 14,
       "scope": "Registered national and agency routes; regional and defence/downstream coverage is partial",
       "limitations": [
@@ -2395,7 +2364,7 @@
       "url": "https://www.asi.it/bandi-e-concorsi/",
       "status": "partial",
       "pages": 14,
-      "remaining": 112,
+      "remaining": 113,
       "errors": [],
       "cap": 14,
       "scope": "Registered national and agency routes; regional and defence/downstream coverage is partial",
@@ -2442,7 +2411,7 @@
       "country": "Latvia",
       "url": "https://www.liaa.gov.lv/en",
       "status": "partial",
-      "pages": 2,
+      "pages": 1,
       "remaining": 0,
       "errors": [],
       "cap": 14,
@@ -2497,10 +2466,10 @@
           "url": "https://lmt.lrv.lt/en/",
           "status": 403,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Lithuania\\Collection-Runs\\2026-12-03T10-40-10-980Z\\5665d8a741fa369d907aa79ca4d6617728d49a9b90e332934fd9274b49a76f62-1796295032132.raw",
-            "sha256": "ff0508384c999d5bb2993fbb1588593a4b7239865bcacff566c31c282aaba59d",
-            "bytes": 5364,
-            "checkedAt": "2026-12-03T10:50:32.133Z",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Lithuania\\Collection-Runs\\2026-12-07T10-27-02-455Z\\5665d8a741fa369d907aa79ca4d6617728d49a9b90e332934fd9274b49a76f62-1796639825344.raw",
+            "sha256": "cca4c3cc36e11b6d9691f3dc15cde4972fc2a79c7a063cfc316af304c68bb91a",
+            "bytes": 5035,
+            "checkedAt": "2026-12-07T10:37:05.344Z",
             "url": "https://lmt.lrv.lt/en/",
             "httpStatus": 403
           }
@@ -2520,7 +2489,7 @@
       "url": "https://space-agency.public.lu/en.html",
       "status": "partial",
       "pages": 14,
-      "remaining": 12,
+      "remaining": 11,
       "errors": [],
       "cap": 14,
       "scope": "Registered national and agency routes; regional and defence/downstream coverage is partial",
@@ -2599,7 +2568,7 @@
       "country": "Malta",
       "url": "https://xjenzamalta.mt/",
       "status": "partial",
-      "pages": 10,
+      "pages": 4,
       "remaining": 0,
       "errors": [],
       "cap": 14,
@@ -2685,7 +2654,7 @@
       "url": "https://www.gov.pl/web/ncbr",
       "status": "partial",
       "pages": 14,
-      "remaining": 48,
+      "remaining": 50,
       "errors": [],
       "cap": 14,
       "scope": "Registered national and agency routes; regional and defence/downstream coverage is partial",
@@ -2723,10 +2692,10 @@
           "url": "https://ptspace.pt/call-doctoral-scholarships-in-space-security/",
           "status": 404,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Portugal\\Collection-Runs\\2026-12-03T10-40-10-980Z\\c3a9ae02211bed30b9cc2b807f2e4a9dbdd0e76bf85ce0f2206e555b835e6faf-1796295095413.raw",
-            "sha256": "2c8e8e498fa09e8c36f77f158196c8f77b6fd794088b3c54f5559357503cd038",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Portugal\\Collection-Runs\\2026-12-07T10-27-02-455Z\\c3a9ae02211bed30b9cc2b807f2e4a9dbdd0e76bf85ce0f2206e555b835e6faf-1796639897000.raw",
+            "sha256": "d32c14f29959d13089ffa9529a03d1e82e33eefcb27a745dec30dd22c5638433",
             "bytes": 91673,
-            "checkedAt": "2026-12-03T10:51:35.414Z",
+            "checkedAt": "2026-12-07T10:38:17.001Z",
             "url": "https://ptspace.pt/call-doctoral-scholarships-in-space-security/",
             "httpStatus": 404
           }
@@ -2768,10 +2737,10 @@
           "url": "https://ptspace.pt/call-doctoral-scholarships-in-space-security/",
           "status": 404,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Portugal\\Collection-Runs\\2026-12-03T10-40-10-980Z\\c3a9ae02211bed30b9cc2b807f2e4a9dbdd0e76bf85ce0f2206e555b835e6faf-1796295117844.raw",
-            "sha256": "2c8e8e498fa09e8c36f77f158196c8f77b6fd794088b3c54f5559357503cd038",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Portugal\\Collection-Runs\\2026-12-07T10-27-02-455Z\\c3a9ae02211bed30b9cc2b807f2e4a9dbdd0e76bf85ce0f2206e555b835e6faf-1796639919843.raw",
+            "sha256": "d32c14f29959d13089ffa9529a03d1e82e33eefcb27a745dec30dd22c5638433",
             "bytes": 91673,
-            "checkedAt": "2026-12-03T10:51:57.845Z",
+            "checkedAt": "2026-12-07T10:38:39.844Z",
             "url": "https://ptspace.pt/call-doctoral-scholarships-in-space-security/",
             "httpStatus": 404
           }
@@ -2806,7 +2775,7 @@
       "country": "Romania",
       "url": "https://uefiscdi.gov.ro/",
       "status": "partial",
-      "pages": 7,
+      "pages": 6,
       "remaining": 0,
       "errors": [],
       "cap": 14,
@@ -2967,7 +2936,7 @@
       "url": "https://www.vinnova.se/en/apply-for-funding/find-the-right-funding/",
       "status": "partial",
       "pages": 14,
-      "remaining": 141,
+      "remaining": 148,
       "errors": [],
       "cap": 14,
       "scope": "Registered national and agency routes; regional and defence/downstream coverage is partial",
@@ -3031,7 +3000,7 @@
       "url": "https://www.gov.uk/guidance/apply-for-funding-academic-community-and-educational",
       "status": "partial",
       "pages": 16,
-      "remaining": 0,
+      "remaining": 4,
       "errors": [],
       "cap": 16,
       "scope": "Official national funding and space-agency routes; partial regional and defence coverage; eligibility must be verified per call",
@@ -3046,7 +3015,7 @@
       "country": "United Kingdom",
       "url": "https://www.ukri.org/opportunity/",
       "status": "partial",
-      "pages": 1,
+      "pages": 3,
       "remaining": 0,
       "errors": [],
       "cap": 8,
@@ -3175,7 +3144,7 @@
       "url": "https://www.forskningsradet.no/utlysninger/",
       "status": "partial",
       "pages": 8,
-      "remaining": 65,
+      "remaining": 66,
       "errors": [],
       "cap": 8,
       "scope": "Official national funding and space-agency routes; partial regional and defence coverage; eligibility must be verified per call",
@@ -3217,10 +3186,10 @@
           "url": "https://nrfu.org.ua/en/news-en/joint-call-collaborative-researcher-project-on-mental-health-in-ukraine-during-and-after-wartime/nrfu@nrfu.org.ua",
           "status": 404,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Ukraine\\Collection-Runs\\2026-12-03T10-40-10-980Z\\bcfc86b423d01f0439049020282fea166b2122b7be563d7b9ed3cbe04fc92cad-1796295174894.raw",
-            "sha256": "f8a4b746974a756fc901353e99d87ef1ab7988ca4f97e3aac6af0549e3a248fd",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Ukraine\\Collection-Runs\\2026-12-07T10-27-02-455Z\\bcfc86b423d01f0439049020282fea166b2122b7be563d7b9ed3cbe04fc92cad-1796639979688.raw",
+            "sha256": "0fa03d228dcfcf43490ee1c07b0713f5053dbbfa818638ed8899c31c1c32f833",
             "bytes": 50079,
-            "checkedAt": "2026-12-03T10:52:54.895Z",
+            "checkedAt": "2026-12-07T10:39:39.689Z",
             "url": "https://nrfu.org.ua/en/news-en/joint-call-collaborative-researcher-project-on-mental-health-in-ukraine-during-and-after-wartime/nrfu@nrfu.org.ua",
             "httpStatus": 404
           }
@@ -3393,7 +3362,7 @@
       "country": "Montenegro",
       "url": "https://fondzainovacije.me/",
       "status": "partial",
-      "pages": 4,
+      "pages": 3,
       "remaining": 0,
       "errors": [],
       "cap": 24,
@@ -3409,7 +3378,7 @@
       "country": "Montenegro",
       "url": "https://fondzainovacije.me/en/",
       "status": "partial",
-      "pages": 13,
+      "pages": 12,
       "remaining": 0,
       "errors": [],
       "cap": 24,
@@ -3442,174 +3411,66 @@
       "url": "https://ancd.gov.md/ro",
       "status": "partial",
       "pages": 10,
-      "remaining": 29,
+      "remaining": 0,
       "errors": [
         {
-          "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2021.02.2025.pdf",
-          "status": 404,
+          "url": "https://ancd.gov.md/ro/content/anunt-concurs",
+          "status": 508,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-03T10-40-10-980Z\\85a7001d405012375d298b82e32864b9cd981f534a8d4ae8d8b2f3428e9cd4e8-1796295210807.raw",
-            "sha256": "5bda80ff7b0e124da62b19b7297a02d950047226d92b8340d20dea4082f7db8a",
-            "bytes": 39456,
-            "checkedAt": "2026-12-03T10:53:30.808Z",
-            "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2021.02.2025.pdf",
-            "httpStatus": 404
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-07T10-27-02-455Z\\39f9f948c15cefd71bebb5df852d9ec74cee53b9539afca3eda5b07ad0c66dd7-1796640006635.raw",
+            "sha256": "d3cffe9f37702e95b3702696987f93ab39922a033e06610275a82a7aae14c96a",
+            "bytes": 288,
+            "checkedAt": "2026-12-07T10:40:06.636Z",
+            "url": "https://ancd.gov.md/ro/content/anunt-concurs",
+            "httpStatus": 508
           }
         },
         {
-          "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2023.12.24.pdf",
-          "status": 404,
+          "url": "https://ancd.gov.md/ro/content/informatii-despre-concurs",
+          "status": 508,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-03T10-40-10-980Z\\f5c8a16c0f13fe7afd3db72eb3e2411f1c3324a5f4cbf039062fcb4569eda966-1796295211189.raw",
-            "sha256": "5bda80ff7b0e124da62b19b7297a02d950047226d92b8340d20dea4082f7db8a",
-            "bytes": 39456,
-            "checkedAt": "2026-12-03T10:53:31.190Z",
-            "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2023.12.24.pdf",
-            "httpStatus": 404
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-07T10-27-02-455Z\\5bfd4cf129e6ed4fec692630aad842f78b6d5794066f4065ec4713fa03e2856a-1796640006760.raw",
+            "sha256": "d3cffe9f37702e95b3702696987f93ab39922a033e06610275a82a7aae14c96a",
+            "bytes": 288,
+            "checkedAt": "2026-12-07T10:40:06.761Z",
+            "url": "https://ancd.gov.md/ro/content/informatii-despre-concurs",
+            "httpStatus": 508
           }
         },
         {
-          "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2004.12.2024_0.pdf",
-          "status": 404,
+          "url": "https://ancd.gov.md/ro/press-releases/concursul-proiectelor-de-inovare-pentru-anii-2024-2025",
+          "status": 508,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-03T10-40-10-980Z\\d370b9d617bb1476e6db7837acbc7919f5f9d2da148d0b4da03a8259a584a8b5-1796295211584.raw",
-            "sha256": "5bda80ff7b0e124da62b19b7297a02d950047226d92b8340d20dea4082f7db8a",
-            "bytes": 39456,
-            "checkedAt": "2026-12-03T10:53:31.585Z",
-            "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2004.12.2024_0.pdf",
-            "httpStatus": 404
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-07T10-27-02-455Z\\5c5a1c6c21cf543ecc160416aa32cc2324cd35310c05199bbfc1a8750412a100-1796640006893.raw",
+            "sha256": "d3cffe9f37702e95b3702696987f93ab39922a033e06610275a82a7aae14c96a",
+            "bytes": 288,
+            "checkedAt": "2026-12-07T10:40:06.894Z",
+            "url": "https://ancd.gov.md/ro/press-releases/concursul-proiectelor-de-inovare-pentru-anii-2024-2025",
+            "httpStatus": 508
           }
         },
         {
-          "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2005.11.2024.pdf",
-          "status": 404,
+          "url": "https://ancd.gov.md/ro/press-releases/concursul-proiectelor-de-transfer-tehnologic-pentru-anii-2024-2025",
+          "status": 508,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-03T10-40-10-980Z\\f474abffd4eb2ebccd1fc5a9c50c1329551d8428c026b20b312d00a7b5486842-1796295211737.raw",
-            "sha256": "5bda80ff7b0e124da62b19b7297a02d950047226d92b8340d20dea4082f7db8a",
-            "bytes": 39456,
-            "checkedAt": "2026-12-03T10:53:31.737Z",
-            "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2005.11.2024.pdf",
-            "httpStatus": 404
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-07T10-27-02-455Z\\5380f4080a8c7a3012e3971a8853fb4821b9bce8aace9157ff81ea4c1d41f7a8-1796640007014.raw",
+            "sha256": "d3cffe9f37702e95b3702696987f93ab39922a033e06610275a82a7aae14c96a",
+            "bytes": 288,
+            "checkedAt": "2026-12-07T10:40:07.015Z",
+            "url": "https://ancd.gov.md/ro/press-releases/concursul-proiectelor-de-transfer-tehnologic-pentru-anii-2024-2025",
+            "httpStatus": 508
           }
         },
         {
-          "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2016.10.2024.pdf",
-          "status": 404,
+          "url": "https://ancd.gov.md/ro/press-releases/concursul-proiectelor-vouchere-inovationale-pentru-anii-2024-2025",
+          "status": 508,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-03T10-40-10-980Z\\901718fa605c32ccd6d476b903179ff55588360d91e3bc93de8facc9eb0cb116-1796295212107.raw",
-            "sha256": "5bda80ff7b0e124da62b19b7297a02d950047226d92b8340d20dea4082f7db8a",
-            "bytes": 39456,
-            "checkedAt": "2026-12-03T10:53:32.109Z",
-            "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2016.10.2024.pdf",
-            "httpStatus": 404
-          }
-        },
-        {
-          "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2013.09.2024%20-%201_0.pdf",
-          "status": 404,
-          "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-03T10-40-10-980Z\\fb0c282981f6515dfba640d0cedbd217452d4bbd4693d2fa3f6f6284c3ff6443-1796295212670.raw",
-            "sha256": "5bda80ff7b0e124da62b19b7297a02d950047226d92b8340d20dea4082f7db8a",
-            "bytes": 39456,
-            "checkedAt": "2026-12-03T10:53:32.671Z",
-            "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2013.09.2024%20-%201_0.pdf",
-            "httpStatus": 404
-          }
-        },
-        {
-          "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2022.07.2024%20-%201.pdf",
-          "status": 404,
-          "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-03T10-40-10-980Z\\b1bf24fc2b8462341a202f1daec89cb32971be9575c313bd5f7af54442ecead5-1796295213143.raw",
-            "sha256": "5bda80ff7b0e124da62b19b7297a02d950047226d92b8340d20dea4082f7db8a",
-            "bytes": 39456,
-            "checkedAt": "2026-12-03T10:53:33.144Z",
-            "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2022.07.2024%20-%201.pdf",
-            "httpStatus": 404
-          }
-        },
-        {
-          "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2013.06.2024.pdf",
-          "status": 404,
-          "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-03T10-40-10-980Z\\bd05bda053f3b79ce9000bbeef9b02589d1e867d6c7fa09bc95a1532d380c745-1796295213662.raw",
-            "sha256": "5bda80ff7b0e124da62b19b7297a02d950047226d92b8340d20dea4082f7db8a",
-            "bytes": 39456,
-            "checkedAt": "2026-12-03T10:53:33.663Z",
-            "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2013.06.2024.pdf",
-            "httpStatus": 404
-          }
-        },
-        {
-          "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2002.05.2024.pdf",
-          "status": 404,
-          "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-03T10-40-10-980Z\\3a5e9dd92e4e094220eb986923efb8a88e81edab8c759fd765155c5ef241430d-1796295213819.raw",
-            "sha256": "5bda80ff7b0e124da62b19b7297a02d950047226d92b8340d20dea4082f7db8a",
-            "bytes": 39456,
-            "checkedAt": "2026-12-03T10:53:33.820Z",
-            "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2002.05.2024.pdf",
-            "httpStatus": 404
-          }
-        },
-        {
-          "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2010.04.2024.pdf",
-          "status": 404,
-          "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-03T10-40-10-980Z\\38ef2130d44d666556f05b26a912e64cc1a2815e1df7a2ee69f76deff2459385-1796295213967.raw",
-            "sha256": "5bda80ff7b0e124da62b19b7297a02d950047226d92b8340d20dea4082f7db8a",
-            "bytes": 39456,
-            "checkedAt": "2026-12-03T10:53:33.968Z",
-            "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2010.04.2024.pdf",
-            "httpStatus": 404
-          }
-        },
-        {
-          "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2024.02.2024.pdf",
-          "status": 404,
-          "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-03T10-40-10-980Z\\289dc85d2feb4fc8b5de53b1409b11d1b84dd113379f5d287cead1aa7f2ae2de-1796295214462.raw",
-            "sha256": "5bda80ff7b0e124da62b19b7297a02d950047226d92b8340d20dea4082f7db8a",
-            "bytes": 39456,
-            "checkedAt": "2026-12-03T10:53:34.464Z",
-            "url": "https://ancd.gov.md/sites/default/files/document/attachments/post%20vacant%20specialist%20principal%20Sec%C8%9Bia%20financiar%20administrativ%C4%83%2024.02.2024.pdf",
-            "httpStatus": 404
-          }
-        },
-        {
-          "url": "https://ancd.gov.md/sites/default/files/document/attachments/%C8%99ef%20direc%C8%9Bie%2C%20Direc%C8%9Bia%20coperare%20interna%C8%9Bional%C4%83%20%C8%99i%20dezvoltare%20durabil%C4%83.pdf",
-          "status": 404,
-          "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-03T10-40-10-980Z\\59efb08f665aaf6d272a4c9ceee797bc550ea8c1a8f1fd79b22471617e882f8d-1796295214842.raw",
-            "sha256": "5bda80ff7b0e124da62b19b7297a02d950047226d92b8340d20dea4082f7db8a",
-            "bytes": 39456,
-            "checkedAt": "2026-12-03T10:53:34.844Z",
-            "url": "https://ancd.gov.md/sites/default/files/document/attachments/%C8%99ef%20direc%C8%9Bie%2C%20Direc%C8%9Bia%20coperare%20interna%C8%9Bional%C4%83%20%C8%99i%20dezvoltare%20durabil%C4%83.pdf",
-            "httpStatus": 404
-          }
-        },
-        {
-          "url": "https://ancd.gov.md/sites/default/files/document/attachments/Lista%20participan%C8%9Bilor%20care%20au%20promovat%20concursul%20DPC.pdf",
-          "status": 404,
-          "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-03T10-40-10-980Z\\69833c9dadcb57aec69c98afec95024aea807fd08ad8140c0ad50974c89bf518-1796295215220.raw",
-            "sha256": "5bda80ff7b0e124da62b19b7297a02d950047226d92b8340d20dea4082f7db8a",
-            "bytes": 39456,
-            "checkedAt": "2026-12-03T10:53:35.222Z",
-            "url": "https://ancd.gov.md/sites/default/files/document/attachments/Lista%20participan%C8%9Bilor%20care%20au%20promovat%20concursul%20DPC.pdf",
-            "httpStatus": 404
-          }
-        },
-        {
-          "url": "https://ancd.gov.md/sites/default/files/document/attachments/Lista%20participan%C8%9Bilor%20care%20au%20promovat%20concursul%20DCCIDD_0.pdf",
-          "status": 404,
-          "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-03T10-40-10-980Z\\ddc968e28fd4177483e575cf80079e7bdf13500cf59f0c69dbc69da80ec1d732-1796295215680.raw",
-            "sha256": "5bda80ff7b0e124da62b19b7297a02d950047226d92b8340d20dea4082f7db8a",
-            "bytes": 39456,
-            "checkedAt": "2026-12-03T10:53:35.681Z",
-            "url": "https://ancd.gov.md/sites/default/files/document/attachments/Lista%20participan%C8%9Bilor%20care%20au%20promovat%20concursul%20DCCIDD_0.pdf",
-            "httpStatus": 404
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Moldova\\Collection-Runs\\2026-12-07T10-27-02-455Z\\0cabe28e83828e6587e5110fa4b1d4726cbf03170a1e8b858c9e10a522a4ea30-1796640007138.raw",
+            "sha256": "d3cffe9f37702e95b3702696987f93ab39922a033e06610275a82a7aae14c96a",
+            "bytes": 288,
+            "checkedAt": "2026-12-07T10:40:07.138Z",
+            "url": "https://ancd.gov.md/ro/press-releases/concursul-proiectelor-vouchere-inovationale-pentru-anii-2024-2025",
+            "httpStatus": 508
           }
         }
       ],
@@ -3713,10 +3574,10 @@
           "url": "https://www.llv.li/en/business/financing-funding/funding",
           "status": 403,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Liechtenstein\\Collection-Runs\\2026-12-03T10-40-10-980Z\\609806cf358cf6825fb70a11e63acf9f59876aae39d516f3e3683fa388e79984-1796295224275.raw",
-            "sha256": "d4edefaa565938ae4e1ecaef5a2045dcdf3cca75ef891b459caf516ab273cd4a",
-            "bytes": 5564,
-            "checkedAt": "2026-12-03T10:53:44.277Z",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Liechtenstein\\Collection-Runs\\2026-12-07T10-27-02-455Z\\609806cf358cf6825fb70a11e63acf9f59876aae39d516f3e3683fa388e79984-1796640026787.raw",
+            "sha256": "5b1384f6a98149a64edbb415fff7af261681c4974e3f5cd96457d10d618f5510",
+            "bytes": 5279,
+            "checkedAt": "2026-12-07T10:40:26.788Z",
             "url": "https://www.llv.li/en/business/financing-funding/funding",
             "httpStatus": 403
           }
@@ -3742,10 +3603,10 @@
           "url": "https://www.llv.li/en/business/financing-funding/promotion-of-research-and-innovation",
           "status": 403,
           "evidence": {
-            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Liechtenstein\\Collection-Runs\\2026-12-03T10-40-10-980Z\\599b51376f35d0d79bcaa1dfa29bd479a93abbfae910f1de6858d462402ebaf2-1796295224358.raw",
-            "sha256": "436e1c5a10e121a82dbbef9f83db588697fdcf962ea79b428ccc1760b9d4bc9e",
-            "bytes": 5694,
-            "checkedAt": "2026-12-03T10:53:44.359Z",
+            "file": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\National-Funding\\Liechtenstein\\Collection-Runs\\2026-12-07T10-27-02-455Z\\599b51376f35d0d79bcaa1dfa29bd479a93abbfae910f1de6858d462402ebaf2-1796640026872.raw",
+            "sha256": "ee23a84f529a45586f008654335fa2ea4512e6fce43d42d6f1176dc44df01d3e",
+            "bytes": 5419,
+            "checkedAt": "2026-12-07T10:40:26.873Z",
             "url": "https://www.llv.li/en/business/financing-funding/promotion-of-research-and-innovation",
             "httpStatus": 403
           }
@@ -3893,22 +3754,6 @@
       "scope": "Rendered root page only; linked call collection may remain incomplete"
     },
     {
-      "id": "Czechia-2-browser",
-      "country": "Czechia",
-      "url": "https://www.czechspaceportal.cz/",
-      "status": "failed",
-      "scope": "Rendered root page only; linked call collection may remain incomplete",
-      "error": "page.goto: net::ERR_CONNECTION_CLOSED at https://www.czechspaceportal.cz/\nCall log:\n\u001b[2m  - navigating to \"https://www.czechspaceportal.cz/\", waiting until \"domcontentloaded\"\u001b[22m\n"
-    },
-    {
-      "id": "Czechia-3-browser",
-      "country": "Czechia",
-      "url": "https://www.czechspaceportal.cz/category/aktuality/",
-      "status": "failed",
-      "scope": "Rendered root page only; linked call collection may remain incomplete",
-      "error": "page.goto: net::ERR_CONNECTION_RESET at https://www.czechspaceportal.cz/category/aktuality/\nCall log:\n\u001b[2m  - navigating to \"https://www.czechspaceportal.cz/category/aktuality/\", waiting until \"domcontentloaded\"\u001b[22m\n"
-    },
-    {
       "id": "France-2-browser",
       "country": "France",
       "url": "https://www.bpifrance.fr/nos-appels-a-projets-concours",
@@ -4017,8 +3862,8 @@
       "id": "Interreg-public-index",
       "status": "reconciled_public_open_index",
       "reportedTotal": 24,
-      "detailChecks": 27,
-      "detailFailures": 1,
+      "detailChecks": 26,
+      "detailFailures": 2,
       "limitations": [
         "Native Open status can include expired deadlines; verify each programme detail.",
         "This is the central Interreg index, not every unlisted regional or programme call."
@@ -4027,32 +3872,32 @@
     {
       "id": "EUSPA-grants-listing",
       "status": "complete_listing_traversal",
-      "checkedAt": "2026-12-03T10:44:10.208Z",
+      "checkedAt": "2026-12-07T10:29:38.460Z",
       "pages": [
         {
           "url": "https://www.euspa.europa.eu/opportunities/procurement-grants/grants",
           "file": "page-1.html",
-          "sha256": "fa96bf9c82c858db8e3bbc13b72de5c9fd174c19775841c51697ae5f33ead5ed"
+          "sha256": "c583b1c1992d42415219392e924ff0674dfbfcfbc561b3dde06a8a5f7d795ebd"
         },
         {
           "url": "https://www.euspa.europa.eu/opportunities/procurement-grants/grants?page=1",
           "file": "page-2.html",
-          "sha256": "6f1568c2fbbd75c96fb1a41a7f337c4a5ced9614d660cb64bc06a1a0a661ef78"
+          "sha256": "0fbc51a42a4f9b50d74710ed299edb06e3fa5ee661c37a974640bc4af8ef7167"
         },
         {
           "url": "https://www.euspa.europa.eu/opportunities/procurement-grants/grants?page=2",
           "file": "page-3.html",
-          "sha256": "e8f295d990536eaa910322ad36ecdb4ff21287ae55a90887d6d04a22890b5060"
+          "sha256": "af7194d84ff339b2d68fbce797d606f4b2da74e82a6093704e1af16c7cd9207f"
         },
         {
           "url": "https://www.euspa.europa.eu/opportunities/procurement-grants/grants?page=3",
           "file": "page-4.html",
-          "sha256": "295d83dc7e444f1d14aa308f62acb0b40d60b04253bdec3f1d2f4d66dc687a06"
+          "sha256": "b1a7f10eec21da3929e30d57ffa28fd15d6dc71b4cdbbbda192041f86475cf02"
         },
         {
           "url": "https://www.euspa.europa.eu/opportunities/procurement-grants/grants?page=4",
           "file": "page-5.html",
-          "sha256": "4fbb6d7a1ca95299a47e6d6a27a30b7079a353d9c27cc223f19232bc62c6f818"
+          "sha256": "14d7556bce7390eabbe3fedc71011fef73a06316cc9957d6bc3e625c707b1577"
         }
       ],
       "listed": 48,
@@ -4061,7 +3906,7 @@
       "limitations": [
         "Only the dedicated EUSPA grants listing. Horizon, prizes and startup programmes are separate routes. Non-closed records require deadline/timezone and detail checks before master admission."
       ],
-      "output": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\EUSPA\\Collection-Runs\\2026-12-03T10-44-09-631Z"
+      "output": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\04_FUNDING\\European-Union\\EUSPA\\Collection-Runs\\2026-12-07T10-29-37-906Z"
     }
   ],
   "validation": {
