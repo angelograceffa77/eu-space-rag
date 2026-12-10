@@ -34,8 +34,8 @@
   {
     "job": "national-FO-Keypsportal-current",
     "state": "traversed",
-    "observations": 4,
-    "reportedTotal": 4,
+    "observations": 5,
+    "reportedTotal": 5,
     "error": null,
     "limitations": [
       "Native current-procurement table only; separate historical table is not traversed or detailed.",
@@ -78,15 +78,15 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
-    "job": "national-MK-eNabavki-current",
-    "state": "reconciled",
-    "observations": 946,
-    "reportedTotal": 946,
-    "error": null,
+    "job": "national-IS-Utbodsvefur-current",
+    "state": "partial",
+    "observations": 0,
+    "reportedTotal": null,
+    "error": "Iceland row identity/deadline schema changed",
     "limitations": [
-      "Official native current-notice Status=1 filter; no subject, buyer or publication-date restriction in request.",
-      "Portal archive/current-year behaviour and separate defence/international-donor channels require additional qualification.",
-      "Current announcement status is not proof of open bidding: complaints, divided procurements and detail deadlines must be rechecked."
+      "Official public inventory without keyword or publication-date filter; totals reconciled.",
+      "Listing contains tenders and market consultations; a future listed deadline alone does not establish open bidding.",
+      "Buyer-platform documents, restricted invitations and unlisted procurements remain separate coverage gaps."
     ],
     "scopeWarnings": [],
     "caps": [],
@@ -95,8 +95,8 @@
   {
     "job": "institution-ESO-current",
     "state": "reconciled",
-    "observations": 8,
-    "reportedTotal": 8,
+    "observations": 7,
+    "reportedTotal": 7,
     "error": null,
     "limitations": [
       "Official public Current catalogue, no keyword or publication-date filter; source counts reconciled.",
@@ -114,8 +114,8 @@
   {
     "job": "national-GB-ContractsFinder-open",
     "state": "reconciled",
-    "observations": 483,
-    "reportedTotal": 483,
+    "observations": 488,
+    "reportedTotal": 488,
     "error": null,
     "limitations": [
       "Official open contract notices, all publication dates and subjects.",
@@ -126,15 +126,32 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
-    "job": "national-IS-Utbodsvefur-current",
+    "job": "national-GB-FTS-open",
+    "state": "partial",
+    "observations": 0,
+    "reportedTotal": null,
+    "error": "FTS open filter not active",
+    "limitations": [
+      "Official open-opportunities form; all subjects and publication dates.",
+      "Includes planning and tender notices; later bidding verification required. Changing inventories may prevent reconciliation.",
+      "UK below-threshold and devolved portal omissions remain possible."
+    ],
+    "scopeWarnings": [
+      "Live UK inventory is not an atomic snapshot; every admitted notice requires current compiled-record verification."
+    ],
+    "caps": [],
+    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
+  },
+  {
+    "job": "national-MK-eNabavki-current",
     "state": "reconciled",
-    "observations": 64,
-    "reportedTotal": 64,
+    "observations": 916,
+    "reportedTotal": 916,
     "error": null,
     "limitations": [
-      "Official public inventory without keyword or publication-date filter; totals reconciled.",
-      "Listing contains tenders and market consultations; a future listed deadline alone does not establish open bidding.",
-      "Buyer-platform documents, restricted invitations and unlisted procurements remain separate coverage gaps."
+      "Official native current-notice Status=1 filter; no subject, buyer or publication-date restriction in request.",
+      "Portal archive/current-year behaviour and separate defence/international-donor channels require additional qualification.",
+      "Current announcement status is not proof of open bidding: complaints, divided procurements and detail deadlines must be rechecked."
     ],
     "scopeWarnings": [],
     "caps": [],
@@ -143,8 +160,8 @@
   {
     "job": "national-SK-EKS-current",
     "state": "reconciled",
-    "observations": 90,
-    "reportedTotal": 90,
+    "observations": 86,
+    "reportedTotal": 86,
     "error": null,
     "limitations": [
       "Official EKS within-offer-deadline filter, all subjects and publication dates.",
@@ -160,8 +177,8 @@
   {
     "job": "national-RS-JNPortal-current",
     "state": "reconciled",
-    "observations": 2043,
-    "reportedTotal": 2043,
+    "observations": 2096,
+    "reportedTotal": 2096,
     "error": null,
     "limitations": [
       "Official submission-deadline search from collection day onward, without publication-date restriction; individual status and precise deadline require recheck.",
@@ -175,8 +192,8 @@
   {
     "job": "national-AT-USP-current",
     "state": "partial",
-    "observations": 1135,
-    "reportedTotal": 175928,
+    "observations": 1077,
+    "reportedTotal": 175994,
     "error": "Metadata traversal finished; undated notices and native bidding status are not verified",
     "limitations": [
       "Full public metadata index only; no historical detail downloads or publication-year restriction.",
@@ -192,8 +209,8 @@
   {
     "job": "institution-NATO-current-deadline",
     "state": "partial",
-    "observations": 108,
-    "reportedTotal": 486,
+    "observations": 99,
+    "reportedTotal": 484,
     "error": "Known-deadline prefix traversed; missing deadlines and other NATO entities or notices absent from the public catalogue remain outside this query",
     "limitations": [
       "Official public NATO opportunity catalogue sorted by native planned closing date; no publication-year or subject search.",
@@ -211,7 +228,7 @@
   {
     "job": "national-SE-eAvrop-current",
     "state": "traversed",
-    "observations": 1538,
+    "observations": 1526,
     "reportedTotal": null,
     "error": null,
     "limitations": [
@@ -277,8 +294,8 @@
   {
     "job": "national-ES-Catalonia-current",
     "state": "reconciled",
-    "observations": 2529,
-    "reportedTotal": 2529,
+    "observations": 2372,
+    "reportedTotal": 2372,
     "error": null,
     "limitations": [
       "Official PSCP dataset selected by current submission deadline, without subject or publication-year restrictions.",
@@ -292,8 +309,8 @@
   {
     "job": "national-SE-Clira-current",
     "state": "partial",
-    "observations": 430,
-    "reportedTotal": 430,
+    "observations": 433,
+    "reportedTotal": 433,
     "error": "Catalogue traversed but repeated identities prevent reconciliation",
     "limitations": [
       "Public advertised procurement catalogue across all subjects and publication years.",
@@ -306,10 +323,10 @@
   },
   {
     "job": "national-PT-active",
-    "state": "partial",
-    "observations": 0,
-    "reportedTotal": null,
-    "error": "Cannot read properties of null (reading 'items')",
+    "state": "reconciled",
+    "observations": 1067,
+    "reportedTotal": 1067,
+    "error": null,
     "limitations": [
       "Official BASE active-announcements filter without publication-date, subject or buyer restrictions.",
       "Current amendments and other notice stages remain separate source records.",
@@ -322,8 +339,8 @@
   {
     "job": "national-GR-works-active",
     "state": "reconciled",
-    "observations": 211,
-    "reportedTotal": 211,
+    "observations": 217,
+    "reportedTotal": 217,
     "error": null,
     "limitations": [
       "Official public-works bid-submission export without publication dates, keywords or CPV filters.",
@@ -334,10 +351,24 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
+    "job": "national-CH-SIMAP-tenders",
+    "state": "traversed",
+    "observations": 9801,
+    "reportedTotal": 9801,
+    "error": null,
+    "limitations": [
+      "Latest-publication tender metadata index; no historical detail backfill.",
+      "Index has no deadline filter; expired/undated records are not presumed open. Restricted documents remain gaps."
+    ],
+    "scopeWarnings": [],
+    "caps": [],
+    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
+  },
+  {
     "job": "national-GR-NEPPS-active",
     "state": "reconciled",
-    "observations": 1016,
-    "reportedTotal": 1016,
+    "observations": 1028,
+    "reportedTotal": 1028,
     "error": null,
     "limitations": [
       "Official active supplies/services export without publication-year, keyword or CPV restrictions.",
@@ -351,8 +382,8 @@
   {
     "job": "national-FR-CNES-current",
     "state": "reconciled",
-    "observations": 15,
-    "reportedTotal": 15,
+    "observations": 14,
+    "reportedTotal": 14,
     "error": null,
     "limitations": [
       "Native all-current-consultations listing without keywords or publication dates.",
@@ -363,10 +394,70 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
+    "job": "national-NO-DOFFIN-ANNOUNCEMENT_OF_COMPETITION",
+    "state": "partial",
+    "observations": 860,
+    "reportedTotal": 860,
+    "error": "Repeated institutional source identities prevent reconciliation",
+    "limitations": [
+      "Official active inventory partitioned by notice type to avoid the 1000-result cap.",
+      "No subject or publication-date restriction; status and submission deadline must be reverified before admission.",
+      "Restricted documents, overlapping partitions and changing inventories remain explicit limitations."
+    ],
+    "scopeWarnings": [],
+    "caps": [],
+    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
+  },
+  {
+    "job": "national-NO-DOFFIN-DYNAMIC_PURCHASING_SCHEME",
+    "state": "reconciled",
+    "observations": 421,
+    "reportedTotal": 421,
+    "error": null,
+    "limitations": [
+      "Official active inventory partitioned by notice type to avoid the 1000-result cap.",
+      "No subject or publication-date restriction; status and submission deadline must be reverified before admission.",
+      "Restricted documents, overlapping partitions and changing inventories remain explicit limitations."
+    ],
+    "scopeWarnings": [],
+    "caps": [],
+    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
+  },
+  {
+    "job": "national-NO-DOFFIN-PRE_ANNOUNCEMENT",
+    "state": "reconciled",
+    "observations": 22,
+    "reportedTotal": 22,
+    "error": null,
+    "limitations": [
+      "Official active inventory partitioned by notice type to avoid the 1000-result cap.",
+      "No subject or publication-date restriction; status and submission deadline must be reverified before admission.",
+      "Restricted documents, overlapping partitions and changing inventories remain explicit limitations."
+    ],
+    "scopeWarnings": [],
+    "caps": [],
+    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
+  },
+  {
+    "job": "national-NO-DOFFIN-QUALIFICATION_SCHEME",
+    "state": "reconciled",
+    "observations": 8,
+    "reportedTotal": 8,
+    "error": null,
+    "limitations": [
+      "Official active inventory partitioned by notice type to avoid the 1000-result cap.",
+      "No subject or publication-date restriction; status and submission deadline must be reverified before admission.",
+      "Restricted documents, overlapping partitions and changing inventories remain explicit limitations."
+    ],
+    "scopeWarnings": [],
+    "caps": [],
+    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
+  },
+  {
     "job": "national-SK-JOSEPHINE-current",
     "state": "traversed",
-    "observations": 9927,
-    "reportedTotal": 9927,
+    "observations": 9923,
+    "reportedTotal": 9923,
     "error": null,
     "limitations": [
       "Official ongoing-state Slovakia inventory; no subject or publication-year filter.",
@@ -425,6 +516,20 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
+    "job": "national-IT-MePA-RDO-current",
+    "state": "reconciled",
+    "observations": 410,
+    "reportedTotal": 410,
+    "error": null,
+    "limitations": [
+      "Public non-archived open RDO catalogue across all subjects.",
+      "Private invitations and regional platforms remain separate."
+    ],
+    "scopeWarnings": [],
+    "caps": [],
+    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
+  },
+  {
     "job": "national-PL-CBK-lowcost-current",
     "state": "reconciled",
     "observations": 0,
@@ -434,6 +539,20 @@
       "Only the native current public tab is collected; during and expired tabs are excluded.",
       "Listing fields and native identities are preserved. Details and attachments require later retrieval.",
       "Visible row count must match the source total; pagination growth fails closed until qualified."
+    ],
+    "scopeWarnings": [],
+    "caps": [],
+    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
+  },
+  {
+    "job": "national-IT-other-bandi-current",
+    "state": "reconciled",
+    "observations": 110,
+    "reportedTotal": 110,
+    "error": null,
+    "limitations": [
+      "Public non-archived Altri Bandi catalogue across all subjects.",
+      "Native status and actual bidding availability require later verification."
     ],
     "scopeWarnings": [],
     "caps": [],
@@ -531,10 +650,10 @@
   },
   {
     "job": "national-SE-Konstpool-current",
-    "state": "partial",
-    "observations": 0,
-    "reportedTotal": null,
-    "error": "Konstpool available-call schema changed",
+    "state": "traversed",
+    "observations": 8,
+    "reportedTotal": 8,
+    "error": null,
     "limitations": [
       "Public available catalogue, all subjects; only the source explicit isProcurement=true flag enters candidate exports.",
       "Original non-procurement calls remain in the unchanged source responses.",
@@ -575,6 +694,21 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
+    "job": "national-DE-DLR-current",
+    "state": "traversed",
+    "observations": 10,
+    "reportedTotal": 10,
+    "error": null,
+    "limitations": [
+      "Dynamically discovers all current public ELViS feeds linked by DLR.",
+      "Feed traversal has no independent total; restricted packages and feed omissions remain gaps.",
+      "No historical feed traversal or space keyword filtering."
+    ],
+    "scopeWarnings": [],
+    "caps": [],
+    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
+  },
+  {
     "job": "national-IT-ASI-scientific-current",
     "state": "traversed",
     "observations": 2,
@@ -599,49 +733,6 @@
       "Official published ongoing-call article without a historical-date window.",
       "Individual bidding status and space relevance remain unverified.",
       "Low and middle value supplier admissions are a separate scope."
-    ],
-    "scopeWarnings": [],
-    "caps": [],
-    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
-  },
-  {
-    "job": "national-IT-MePA-RDO-current",
-    "state": "reconciled",
-    "observations": 414,
-    "reportedTotal": 414,
-    "error": null,
-    "limitations": [
-      "Public non-archived open RDO catalogue across all subjects.",
-      "Private invitations and regional platforms remain separate."
-    ],
-    "scopeWarnings": [],
-    "caps": [],
-    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
-  },
-  {
-    "job": "national-IT-other-bandi-current",
-    "state": "reconciled",
-    "observations": 118,
-    "reportedTotal": 118,
-    "error": null,
-    "limitations": [
-      "Public non-archived Altri Bandi catalogue across all subjects.",
-      "Native status and actual bidding availability require later verification."
-    ],
-    "scopeWarnings": [],
-    "caps": [],
-    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
-  },
-  {
-    "job": "national-DE-DLR-current",
-    "state": "traversed",
-    "observations": 10,
-    "reportedTotal": 10,
-    "error": null,
-    "limitations": [
-      "Dynamically discovers all current public ELViS feeds linked by DLR.",
-      "Feed traversal has no independent total; restricted packages and feed omissions remain gaps.",
-      "No historical feed traversal or space keyword filtering."
     ],
     "scopeWarnings": [],
     "caps": [],
@@ -691,40 +782,10 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
-    "job": "national-ES-published",
-    "state": "partial",
-    "observations": 0,
-    "reportedTotal": null,
-    "error": "page.waitForNavigation: Timeout 45000ms exceeded.",
-    "limitations": [
-      "Public PLACSP published query without space or publication-date restrictions.",
-      "Published status and future deadline are discovery signals, not verified bid availability.",
-      "Regional-only and restricted opportunities remain separate."
-    ],
-    "scopeWarnings": [],
-    "caps": [],
-    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
-  },
-  {
-    "job": "national-ES-deadline",
-    "state": "partial",
-    "observations": 0,
-    "reportedTotal": null,
-    "error": "page.waitForNavigation: Timeout 45000ms exceeded.",
-    "limitations": [
-      "Public PLACSP deadline query without space or publication-date restrictions.",
-      "Published status and future deadline are discovery signals, not verified bid availability.",
-      "Regional-only and restricted opportunities remain separate."
-    ],
-    "scopeWarnings": [],
-    "caps": [],
-    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
-  },
-  {
     "job": "institution-EUMETSAT-current",
     "state": "traversed",
-    "observations": 6,
-    "reportedTotal": 6,
+    "observations": 7,
+    "reportedTotal": 7,
     "error": null,
     "limitations": [
       "Official current listing across all subjects; no historical archive collection.",
@@ -751,6 +812,21 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
+    "job": "national-ES-published",
+    "state": "partial",
+    "observations": 0,
+    "reportedTotal": null,
+    "error": "page.waitForNavigation: Timeout 45000ms exceeded.",
+    "limitations": [
+      "Public PLACSP published query without space or publication-date restrictions.",
+      "Published status and future deadline are discovery signals, not verified bid availability.",
+      "Regional-only and restricted opportunities remain separate."
+    ],
+    "scopeWarnings": [],
+    "caps": [],
+    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
+  },
+  {
     "job": "institution-ECMWF-DestinE-current",
     "state": "traversed",
     "observations": 1,
@@ -768,8 +844,8 @@
   {
     "job": "national-EE-status-11",
     "state": "traversed",
-    "observations": 533,
-    "reportedTotal": 533,
+    "observations": 546,
+    "reportedTotal": 546,
     "error": null,
     "limitations": [
       "Broad official current-status inventory without publication-year floor or subject filters.",
@@ -783,8 +859,8 @@
   {
     "job": "national-EE-status-14",
     "state": "traversed",
-    "observations": 226,
-    "reportedTotal": 226,
+    "observations": 228,
+    "reportedTotal": 228,
     "error": null,
     "limitations": [
       "Broad official current-status inventory without publication-year floor or subject filters.",
@@ -811,10 +887,25 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
+    "job": "national-ES-deadline",
+    "state": "partial",
+    "observations": 0,
+    "reportedTotal": null,
+    "error": "page.waitForNavigation: Timeout 45000ms exceeded.",
+    "limitations": [
+      "Public PLACSP deadline query without space or publication-date restrictions.",
+      "Published status and future deadline are discovery signals, not verified bid availability.",
+      "Regional-only and restricted opportunities remain separate."
+    ],
+    "scopeWarnings": [],
+    "caps": [],
+    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
+  },
+  {
     "job": "national-LU-open",
     "state": "reconciled",
-    "observations": 243,
-    "reportedTotal": 243,
+    "observations": 247,
+    "reportedTotal": 247,
     "error": null,
     "limitations": [
       "Official deadline-bearing notices of all types without the default publication-date window.",
@@ -828,9 +919,9 @@
   {
     "job": "national-SE-kommers-open",
     "state": "partial",
-    "observations": 360,
-    "reportedTotal": null,
-    "error": "page.waitForNavigation: Timeout 45000ms exceeded.",
+    "observations": 699,
+    "reportedTotal": 699,
+    "error": "All pages visited but repeated source identities prevent independent completeness",
     "limitations": [
       "Kommers current notices with old-notice search disabled and no subject filters.",
       "Pagination traversal has no independent record total.",
@@ -841,42 +932,11 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
-    "job": "national-FR-PLACE-current",
-    "state": "partial",
-    "observations": 1220,
-    "reportedTotal": 1462,
-    "error": "page.waitForNavigation: Timeout 45000ms exceeded.",
-    "limitations": [
-      "Native all-current-consultations listing without keywords or publication dates.",
-      "Listing status and details require subsequent lifecycle verification."
-    ],
-    "scopeWarnings": [],
-    "caps": [],
-    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
-  },
-  {
-    "job": "national-GB-FTS-open",
-    "state": "partial",
-    "observations": 1399,
-    "reportedTotal": 1399,
-    "error": "Inventory changed during traversal; observations retained without a completeness claim",
-    "limitations": [
-      "Official open-opportunities form; all subjects and publication dates.",
-      "Includes planning and tender notices; later bidding verification required. Changing inventories may prevent reconciliation.",
-      "UK below-threshold and devolved portal omissions remain possible."
-    ],
-    "scopeWarnings": [
-      "Live UK inventory is not an atomic snapshot; every admitted notice requires current compiled-record verification."
-    ],
-    "caps": [],
-    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
-  },
-  {
     "job": "institution-ESA-issued-competition",
-    "state": "failed",
-    "observations": 0,
-    "reportedTotal": null,
-    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://esastar-publication-ext.sso.esa.int/ESATenderActions/filter/cfp_issued\", waiting until \"domcontentloaded\"\u001b[22m\n",
+    "state": "reconciled",
+    "observations": 149,
+    "reportedTotal": 149,
+    "error": null,
     "limitations": [
       "Public ESA issued status for open competition; no publication-year or keyword filter.",
       "Issued is a discovery status and does not prove an unexpired bidding deadline.",
@@ -888,10 +948,10 @@
   },
   {
     "job": "institution-ESA-issued-cfp",
-    "state": "failed",
-    "observations": 0,
-    "reportedTotal": null,
-    "error": "page.goto: Timeout 45000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://esastar-publication-ext.sso.esa.int/ESATenderActions/filter/cfp_issued\", waiting until \"domcontentloaded\"\u001b[22m\n",
+    "state": "reconciled",
+    "observations": 110,
+    "reportedTotal": 110,
+    "error": null,
     "limitations": [
       "Public ESA issued status for calls for proposals; no publication-year or keyword filter.",
       "Issued is a discovery status and does not prove an unexpired bidding deadline.",
@@ -904,8 +964,8 @@
   {
     "job": "national-IT-consip-open",
     "state": "reconciled",
-    "observations": 26,
-    "reportedTotal": 26,
+    "observations": 27,
+    "reportedTotal": 27,
     "error": null,
     "limitations": [
       "Non-archived Consip public initiatives across all subjects.",
@@ -919,8 +979,8 @@
   {
     "job": "national-IE-open",
     "state": "reconciled",
-    "observations": 592,
-    "reportedTotal": 592,
+    "observations": 589,
+    "reportedTotal": 589,
     "error": null,
     "limitations": [
       "Native tender-submission status across all subjects without publication-year filters.",
@@ -932,11 +992,25 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
-    "job": "national-LT-open",
+    "job": "national-FR-PLACE-current",
     "state": "partial",
-    "observations": 400,
-    "reportedTotal": 969,
-    "error": "page.waitForNavigation: Timeout 45000ms exceeded.",
+    "observations": 440,
+    "reportedTotal": 1467,
+    "error": "page.waitForNavigation: net::ERR_EMPTY_RESPONSE",
+    "limitations": [
+      "Native all-current-consultations listing without keywords or publication dates.",
+      "Listing status and details require subsequent lifecycle verification."
+    ],
+    "scopeWarnings": [],
+    "caps": [],
+    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
+  },
+  {
+    "job": "national-LT-open",
+    "state": "reconciled",
+    "observations": 960,
+    "reportedTotal": 960,
+    "error": null,
     "limitations": [
       "Native tender-submission status across all subjects without publication-year filters.",
       "Public workspace status requires subsequent native deadline and lifecycle checks.",
@@ -979,8 +1053,8 @@
   {
     "job": "national-HR-open",
     "state": "reconciled",
-    "observations": 1645,
-    "reportedTotal": 1645,
+    "observations": 1635,
+    "reportedTotal": 1635,
     "error": null,
     "limitations": [
       "Public current and invitation-only statuses without subject or publication-date filters.",
@@ -1007,29 +1081,11 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
-    "job": "national-RO-advertisements-recent",
-    "state": "partial",
-    "observations": 199,
-    "reportedTotal": null,
-    "error": "apiRequestContext.post: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - → POST https://www.e-licitatie.ro/api-pub/AdvNoticeCommon/GetAdvNoticeList/\u001b[22m\n\u001b[2m    - user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0\u001b[22m\n\u001b[2m    - accept: application/json, text/plain, */*\u001b[22m\n\u001b[2m    - accept-encoding: gzip, deflate, br, zstd\u001b[22m\n\u001b[2m    - accept-language: en-GB,en;q=0.9,en-US;q=0.8\u001b[22m\n\u001b[2m    - authorization: Bearer null\u001b[22m\n\u001b[2m    - connection: keep-alive\u001b[22m\n\u001b[2m    - content-type: application/json;charset=UTF-8\u001b[22m\n\u001b[2m    - culture: ro-RO\u001b[22m\n\u001b[2m    - httpsessionid: null\u001b[22m\n\u001b[2m    - origin: https://www.e-licitatie.ro\u001b[22m\n\u001b[2m    - referer: https://www.e-licitatie.ro/pub/adv-notices/list/1\u001b[22m\n\u001b[2m    - refreshtoken: null\u001b[22m\n\u001b[2m    - sec-fetch-dest: empty\u001b[22m\n\u001b[2m    - sec-fetch-mode: cors\u001b[22m\n\u001b[2m    - sec-fetch-site: same-origin\u001b[22m\n\u001b[2m    - sec-ch-ua: \"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Microsoft Edge\";v=\"158\"\u001b[22m\n\u001b[2m    - sec-ch-ua-mobile: ?0\u001b[22m\n\u001b[2m    - sec-ch-ua-platform: \"Windows\"\u001b[22m\n\u001b[2m    - content-length: 128\u001b[22m\n\u001b[2m    - cookie: _HttpSessionID=6B08F734515A46FF880C25DDF82442A1; culture=ro-RO; isCompact=true\u001b[22m\n",
-    "limitations": [
-      "Rolling fourteen-day publication window plus today; current-deadline candidates only, no historical details.",
-      "Older still-open advertisements cannot be certified because the public API lacks a working deadline filter."
-    ],
-    "scopeWarnings": [
-      "Only the rolling fourteen-day publication window plus today is covered. Older still-open advertisements remain a known gap.",
-      "Source deadline filter is unsupported; listing metadata is screened locally. No historical detail requests and no 2020 backfill.",
-      "Published native state plus future deadline is discovery only, not verified bidding eligibility."
-    ],
-    "caps": [],
-    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
-  },
-  {
     "job": "national-RO-open",
-    "state": "partial",
-    "observations": 1300,
-    "reportedTotal": 1746,
-    "error": "Source total changed; start a new snapshot, retain evidence",
+    "state": "reconciled",
+    "observations": 1755,
+    "reportedTotal": 1755,
+    "error": null,
     "limitations": [
       "SEAP public contract-notice submission deadline filter without subject or publication-date restrictions.",
       "Advertisements and direct purchases need separate routes; searchTooLong is treated as incomplete.",
@@ -1041,10 +1097,10 @@
   },
   {
     "job": "national-BE-open",
-    "state": "failed",
-    "observations": 0,
-    "reportedTotal": null,
-    "error": "Belgian public search request not observed",
+    "state": "reconciled",
+    "observations": 1644,
+    "reportedTotal": 1644,
+    "error": null,
     "limitations": [
       "Official tender-submission deadline filter with no space or publication-year restrictions.",
       "Anonymous public workspace discovery; native status and separate lots still require verification.",
@@ -1059,7 +1115,7 @@
     "state": "partial",
     "observations": 0,
     "reportedTotal": null,
-    "error": "connect ETIMEDOUT 213.91.191.138:443",
+    "error": "HTTP 401",
     "limitations": [
       "Official opened-status CAIS EOP inventory without keyword, CPV or publication-year restriction.",
       "Opened status is discovery only; cancellations, suspensions and deadlines require native verification.",
@@ -1070,54 +1126,28 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
-    "job": "national-CH-SIMAP-tenders",
+    "job": "national-RO-advertisements-recent",
     "state": "partial",
-    "observations": 5500,
-    "reportedTotal": 5500,
-    "error": "timeout of 45000ms exceeded",
+    "observations": 671,
+    "reportedTotal": 1771,
+    "error": "Recent publication window traversed; older still-open advertisements remain outside this source scope",
     "limitations": [
-      "Latest-publication tender metadata index; no historical detail backfill.",
-      "Index has no deadline filter; expired/undated records are not presumed open. Restricted documents remain gaps."
+      "Rolling fourteen-day publication window plus today; current-deadline candidates only, no historical details.",
+      "Older still-open advertisements cannot be certified because the public API lacks a working deadline filter."
     ],
-    "scopeWarnings": [],
-    "caps": [],
-    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
-  },
-  {
-    "job": "national-NO-DOFFIN-ANNOUNCEMENT_OF_COMPETITION",
-    "state": "partial",
-    "observations": 852,
-    "reportedTotal": 852,
-    "error": "Repeated institutional source identities prevent reconciliation",
-    "limitations": [
-      "Official active inventory partitioned by notice type to avoid the 1000-result cap.",
-      "No subject or publication-date restriction; status and submission deadline must be reverified before admission.",
-      "Restricted documents, overlapping partitions and changing inventories remain explicit limitations."
+    "scopeWarnings": [
+      "Only the rolling fourteen-day publication window plus today is covered. Older still-open advertisements remain a known gap.",
+      "Source deadline filter is unsupported; listing metadata is screened locally. No historical detail requests and no 2020 backfill.",
+      "Published native state plus future deadline is discovery only, not verified bidding eligibility."
     ],
-    "scopeWarnings": [],
-    "caps": [],
-    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
-  },
-  {
-    "job": "national-CZ-open",
-    "state": "partial",
-    "observations": 5300,
-    "reportedTotal": null,
-    "error": "timeout of 45000ms exceeded",
-    "limitations": [
-      "All NEN not-terminated procedures without keywords or publication-year restrictions.",
-      "Not terminated includes expired or later-stage procedures; native lifecycle verification remains required.",
-      "Pagination exhaustion has no independent record total; other Czech platforms remain separate."
-    ],
-    "scopeWarnings": [],
     "caps": [],
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
     "job": "national-SI-open",
     "state": "reconciled",
-    "observations": 719,
-    "reportedTotal": 719,
+    "observations": 718,
+    "reportedTotal": 718,
     "error": null,
     "limitations": [
       "Official submission-date filter without CPV, keywords or publication-year restriction.",
@@ -1129,56 +1159,11 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
-    "job": "national-NO-DOFFIN-DYNAMIC_PURCHASING_SCHEME",
-    "state": "reconciled",
-    "observations": 420,
-    "reportedTotal": 420,
-    "error": null,
-    "limitations": [
-      "Official active inventory partitioned by notice type to avoid the 1000-result cap.",
-      "No subject or publication-date restriction; status and submission deadline must be reverified before admission.",
-      "Restricted documents, overlapping partitions and changing inventories remain explicit limitations."
-    ],
-    "scopeWarnings": [],
-    "caps": [],
-    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
-  },
-  {
-    "job": "national-NO-DOFFIN-PRE_ANNOUNCEMENT",
-    "state": "reconciled",
-    "observations": 22,
-    "reportedTotal": 22,
-    "error": null,
-    "limitations": [
-      "Official active inventory partitioned by notice type to avoid the 1000-result cap.",
-      "No subject or publication-date restriction; status and submission deadline must be reverified before admission.",
-      "Restricted documents, overlapping partitions and changing inventories remain explicit limitations."
-    ],
-    "scopeWarnings": [],
-    "caps": [],
-    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
-  },
-  {
-    "job": "national-NO-DOFFIN-QUALIFICATION_SCHEME",
-    "state": "partial",
-    "observations": 0,
-    "reportedTotal": null,
-    "error": "timeout of 45000ms exceeded",
-    "limitations": [
-      "Official active inventory partitioned by notice type to avoid the 1000-result cap.",
-      "No subject or publication-date restriction; status and submission deadline must be reverified before admission.",
-      "Restricted documents, overlapping partitions and changing inventories remain explicit limitations."
-    ],
-    "scopeWarnings": [],
-    "caps": [],
-    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
-  },
-  {
     "job": "national-LV-IUB-active",
-    "state": "partial",
-    "observations": 820,
-    "reportedTotal": 902,
-    "error": "connect ETIMEDOUT 212.70.163.51:443",
+    "state": "reconciled",
+    "observations": 923,
+    "reportedTotal": 923,
+    "error": null,
     "limitations": [
       "Official active-procurement or native submission-date search without publication-year or subject restrictions.",
       "Original notices and versions retained; active and date scopes overlap and are not unique open tender counts.",
@@ -1213,10 +1198,10 @@
   },
   {
     "job": "national-SE-Mercell-current",
-    "state": "reconciled",
-    "observations": 2858,
-    "reportedTotal": 6152,
-    "error": null,
+    "state": "partial",
+    "observations": 2871,
+    "reportedTotal": 6066,
+    "error": "Changing catalogue or repeated identities; current inventory needs reconciliation",
     "limitations": [
       "Public Swedish catalogue metadata traversed without subject or publication-year filters; only native current candidates exported.",
       "NoTimeLimit and missing deadlines remain unverified; catalogue coverage is not national completeness."
@@ -1231,13 +1216,28 @@
   {
     "job": "national-LV-open",
     "state": "partial",
-    "observations": 4800,
-    "reportedTotal": 5800,
-    "error": "EPERM: operation not permitted, rename 'C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\03_PROCUREMENT\\Procurement Data\\open-only\\daily-runs\\2026-12-09-1796806801944\\discovery\\national-LV-open\\state.json.tmp' -> 'C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\03_PROCUREMENT\\Procurement Data\\open-only\\daily-runs\\2026-12-09-1796806801944\\discovery\\national-LV-open\\state.json'",
+    "observations": 0,
+    "reportedTotal": null,
+    "error": "page.goto: net::ERR_CONNECTION_TIMED_OUT at https://www.eis.gov.lv/EKEIS/Supplier",
     "limitations": [
       "Official announced-status listing; no keyword or publication-year restriction.",
       "Announced state is discovery only; expiry, cancellation and lot status require detail verification.",
       "No claim for notices absent from EIS or restricted documents."
+    ],
+    "scopeWarnings": [],
+    "caps": [],
+    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
+  },
+  {
+    "job": "national-DE-open",
+    "state": "partial",
+    "observations": 46459,
+    "reportedTotal": 51933,
+    "error": "German partition total changed; retain evidence and start a new snapshot",
+    "limitations": [
+      "Official active lots inventory without keywords, CPV or publication-year restrictions.",
+      "Active flag is not verified open bidding; native lifecycle checks remain required.",
+      "Lots and publication versions are preserved separately; federal aggregation may omit local portals."
     ],
     "scopeWarnings": [],
     "caps": [],
@@ -1261,8 +1261,8 @@
   {
     "job": "national-NL-open",
     "state": "reconciled",
-    "observations": 4041,
-    "reportedTotal": 4041,
+    "observations": 4050,
+    "reportedTotal": 4050,
     "error": null,
     "limitations": [
       "Official closing-date filter; no keyword or publication-date restriction.",
@@ -1276,8 +1276,8 @@
   {
     "job": "national-DK-open",
     "state": "reconciled",
-    "observations": 2470,
-    "reportedTotal": 2470,
+    "observations": 2483,
+    "reportedTotal": 2483,
     "error": null,
     "limitations": [
       "Official AKTIV public listing without keyword or publication-date restrictions.",
@@ -1289,25 +1289,10 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
-    "job": "national-DE-open",
-    "state": "partial",
-    "observations": 20694,
-    "reportedTotal": 52277,
-    "error": "German partition total changed; retain evidence and start a new snapshot",
-    "limitations": [
-      "Official active lots inventory without keywords, CPV or publication-year restrictions.",
-      "Active flag is not verified open bidding; native lifecycle checks remain required.",
-      "Lots and publication versions are preserved separately; federal aggregation may omit local portals."
-    ],
-    "scopeWarnings": [],
-    "caps": [],
-    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
-  },
-  {
     "job": "national-FR-open",
     "state": "reconciled",
-    "observations": 5934,
-    "reportedTotal": 5934,
+    "observations": 6022,
+    "reportedTotal": 6022,
     "error": null,
     "limitations": [
       "BOAMP deadline-bearing notices across all subjects; no publication-year cutoff.",
@@ -1319,25 +1304,10 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
-    "job": "ted-AUT",
-    "state": "reconciled",
-    "observations": 338,
-    "reportedTotal": 338,
-    "error": null,
-    "limitations": [
-      "Future deadline is discovery evidence, not confirmed bidding status.",
-      "No-deadline notices and below-threshold national notices are outside this query.",
-      "TED global pagination limits must be qualified."
-    ],
-    "scopeWarnings": [],
-    "caps": [],
-    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
-  },
-  {
     "job": "national-FI-open",
     "state": "reconciled",
-    "observations": 1656,
-    "reportedTotal": 1656,
+    "observations": 1669,
+    "reportedTotal": 1669,
     "error": null,
     "limitations": [
       "Deadline-bearing HILMA index including all subject areas; no publication-year cutoff.",
@@ -1349,10 +1319,10 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
-    "job": "ted-BEL",
+    "job": "ted-AUT",
     "state": "reconciled",
-    "observations": 861,
-    "reportedTotal": 861,
+    "observations": 313,
+    "reportedTotal": 313,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1364,14 +1334,15 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
-    "job": "sedia-open",
-    "state": "partial",
-    "observations": 930,
-    "reportedTotal": 930,
-    "error": "Catalogue traversed but repeated identities prevent reconciliation",
+    "job": "ted-BEL",
+    "state": "reconciled",
+    "observations": 870,
+    "reportedTotal": 870,
+    "error": null,
     "limitations": [
-      "Source-reported open procurement only; status requires detail verification.",
-      "Coverage of national notices outside SEDIA is not implied."
+      "Future deadline is discovery evidence, not confirmed bidding status.",
+      "No-deadline notices and below-threshold national notices are outside this query.",
+      "TED global pagination limits must be qualified."
     ],
     "scopeWarnings": [],
     "caps": [],
@@ -1380,8 +1351,8 @@
   {
     "job": "ted-BGR",
     "state": "reconciled",
-    "observations": 707,
-    "reportedTotal": 707,
+    "observations": 714,
+    "reportedTotal": 714,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1395,8 +1366,8 @@
   {
     "job": "ted-HRV",
     "state": "reconciled",
-    "observations": 578,
-    "reportedTotal": 578,
+    "observations": 570,
+    "reportedTotal": 570,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1410,8 +1381,8 @@
   {
     "job": "ted-CYP",
     "state": "reconciled",
-    "observations": 60,
-    "reportedTotal": 60,
+    "observations": 59,
+    "reportedTotal": 59,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1425,8 +1396,8 @@
   {
     "job": "ted-CZE",
     "state": "reconciled",
-    "observations": 1384,
-    "reportedTotal": 1384,
+    "observations": 1426,
+    "reportedTotal": 1426,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1440,8 +1411,8 @@
   {
     "job": "ted-DNK",
     "state": "reconciled",
-    "observations": 268,
-    "reportedTotal": 268,
+    "observations": 270,
+    "reportedTotal": 270,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1455,8 +1426,8 @@
   {
     "job": "ted-EST",
     "state": "reconciled",
-    "observations": 247,
-    "reportedTotal": 247,
+    "observations": 245,
+    "reportedTotal": 245,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1470,8 +1441,8 @@
   {
     "job": "ted-FIN",
     "state": "reconciled",
-    "observations": 624,
-    "reportedTotal": 624,
+    "observations": 632,
+    "reportedTotal": 632,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1485,8 +1456,8 @@
   {
     "job": "ted-FRA",
     "state": "reconciled",
-    "observations": 3878,
-    "reportedTotal": 3878,
+    "observations": 3964,
+    "reportedTotal": 3964,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1500,8 +1471,8 @@
   {
     "job": "ted-DEU",
     "state": "reconciled",
-    "observations": 7657,
-    "reportedTotal": 7657,
+    "observations": 7745,
+    "reportedTotal": 7745,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1515,8 +1486,8 @@
   {
     "job": "ted-GRC",
     "state": "reconciled",
-    "observations": 567,
-    "reportedTotal": 567,
+    "observations": 570,
+    "reportedTotal": 570,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1530,8 +1501,8 @@
   {
     "job": "ted-HUN",
     "state": "reconciled",
-    "observations": 308,
-    "reportedTotal": 308,
+    "observations": 315,
+    "reportedTotal": 315,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1545,8 +1516,8 @@
   {
     "job": "ted-IRL",
     "state": "reconciled",
-    "observations": 395,
-    "reportedTotal": 395,
+    "observations": 391,
+    "reportedTotal": 391,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1560,8 +1531,8 @@
   {
     "job": "ted-ITA",
     "state": "reconciled",
-    "observations": 1564,
-    "reportedTotal": 1564,
+    "observations": 1522,
+    "reportedTotal": 1522,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1575,8 +1546,8 @@
   {
     "job": "ted-LVA",
     "state": "reconciled",
-    "observations": 430,
-    "reportedTotal": 430,
+    "observations": 452,
+    "reportedTotal": 452,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1590,8 +1561,8 @@
   {
     "job": "ted-LTU",
     "state": "reconciled",
-    "observations": 503,
-    "reportedTotal": 503,
+    "observations": 496,
+    "reportedTotal": 496,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1605,8 +1576,8 @@
   {
     "job": "ted-LUX",
     "state": "reconciled",
-    "observations": 162,
-    "reportedTotal": 162,
+    "observations": 168,
+    "reportedTotal": 168,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1620,8 +1591,8 @@
   {
     "job": "ted-MLT",
     "state": "reconciled",
-    "observations": 172,
-    "reportedTotal": 172,
+    "observations": 160,
+    "reportedTotal": 160,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1635,8 +1606,8 @@
   {
     "job": "ted-NLD",
     "state": "reconciled",
-    "observations": 1283,
-    "reportedTotal": 1283,
+    "observations": 1301,
+    "reportedTotal": 1301,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1650,8 +1621,8 @@
   {
     "job": "ted-POL",
     "state": "reconciled",
-    "observations": 3769,
-    "reportedTotal": 3769,
+    "observations": 3813,
+    "reportedTotal": 3813,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1665,8 +1636,8 @@
   {
     "job": "ted-PRT",
     "state": "reconciled",
-    "observations": 631,
-    "reportedTotal": 631,
+    "observations": 611,
+    "reportedTotal": 611,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1680,8 +1651,8 @@
   {
     "job": "ted-ROU",
     "state": "reconciled",
-    "observations": 1069,
-    "reportedTotal": 1069,
+    "observations": 1095,
+    "reportedTotal": 1095,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1695,8 +1666,8 @@
   {
     "job": "ted-SVK",
     "state": "reconciled",
-    "observations": 289,
-    "reportedTotal": 289,
+    "observations": 291,
+    "reportedTotal": 291,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1710,8 +1681,8 @@
   {
     "job": "ted-SVN",
     "state": "reconciled",
-    "observations": 393,
-    "reportedTotal": 393,
+    "observations": 391,
+    "reportedTotal": 391,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1725,8 +1696,8 @@
   {
     "job": "ted-ESP",
     "state": "reconciled",
-    "observations": 2326,
-    "reportedTotal": 2326,
+    "observations": 2209,
+    "reportedTotal": 2209,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1740,8 +1711,8 @@
   {
     "job": "ted-SWE",
     "state": "reconciled",
-    "observations": 1156,
-    "reportedTotal": 1156,
+    "observations": 1153,
+    "reportedTotal": 1153,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1770,8 +1741,8 @@
   {
     "job": "ted-CHE",
     "state": "reconciled",
-    "observations": 695,
-    "reportedTotal": 695,
+    "observations": 681,
+    "reportedTotal": 681,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1785,8 +1756,8 @@
   {
     "job": "ted-NOR",
     "state": "reconciled",
-    "observations": 577,
-    "reportedTotal": 577,
+    "observations": 592,
+    "reportedTotal": 592,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1830,8 +1801,8 @@
   {
     "job": "ted-ISL",
     "state": "reconciled",
-    "observations": 47,
-    "reportedTotal": 47,
+    "observations": 46,
+    "reportedTotal": 46,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1845,8 +1816,8 @@
   {
     "job": "ted-SRB",
     "state": "reconciled",
-    "observations": 4,
-    "reportedTotal": 4,
+    "observations": 5,
+    "reportedTotal": 5,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1905,8 +1876,8 @@
   {
     "job": "ted-MNE",
     "state": "reconciled",
-    "observations": 4,
-    "reportedTotal": 4,
+    "observations": 5,
+    "reportedTotal": 5,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1920,8 +1891,8 @@
   {
     "job": "ted-MKD",
     "state": "reconciled",
-    "observations": 94,
-    "reportedTotal": 94,
+    "observations": 93,
+    "reportedTotal": 93,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1935,8 +1906,8 @@
   {
     "job": "ted-MDA",
     "state": "reconciled",
-    "observations": 41,
-    "reportedTotal": 41,
+    "observations": 45,
+    "reportedTotal": 45,
     "error": null,
     "limitations": [
       "Future deadline is discovery evidence, not confirmed bidding status.",
@@ -1972,6 +1943,21 @@
       "Future deadline is discovery evidence, not confirmed bidding status.",
       "No-deadline notices and below-threshold national notices are outside this query.",
       "TED global pagination limits must be qualified."
+    ],
+    "scopeWarnings": [],
+    "caps": [],
+    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
+  },
+  {
+    "job": "national-PL-open",
+    "state": "partial",
+    "observations": 9294,
+    "reportedTotal": 9267,
+    "error": "Polish inventory total changed after collection: 9267 -> 9294",
+    "limitations": [
+      "Broad public Board deadline search with no keyword or publication-year floor.",
+      "Publication-date partitions avoid the source result cap; source changes remain explicit coverage gaps.",
+      "Ten-record pages respect the 30 requests/minute limit; no-deadline and legacy sources are separate."
     ],
     "scopeWarnings": [],
     "caps": [],
@@ -2098,15 +2084,29 @@
     "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
   },
   {
-    "job": "national-PL-open",
+    "job": "sedia-open",
     "state": "partial",
-    "observations": 9299,
-    "reportedTotal": 9277,
-    "error": "EPERM: operation not permitted, rename 'C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\03_PROCUREMENT\\Procurement Data\\open-only\\daily-runs\\2026-12-09-1796806801944\\discovery\\national-PL-open\\state.json.tmp' -> 'C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\03_PROCUREMENT\\Procurement Data\\open-only\\daily-runs\\2026-12-09-1796806801944\\discovery\\national-PL-open\\state.json'",
+    "observations": 931,
+    "reportedTotal": 931,
+    "error": "Catalogue traversed but repeated identities prevent reconciliation",
     "limitations": [
-      "Broad public Board deadline search with no keyword or publication-year floor.",
-      "Publication-date partitions avoid the source result cap; source changes remain explicit coverage gaps.",
-      "Ten-record pages respect the 30 requests/minute limit; no-deadline and legacy sources are separate."
+      "Source-reported open procurement only; status requires detail verification.",
+      "Coverage of national notices outside SEDIA is not implied."
+    ],
+    "scopeWarnings": [],
+    "caps": [],
+    "countScope": "Unclassified discovery observations; not the number of verified open space tenders"
+  },
+  {
+    "job": "national-CZ-open",
+    "state": "partial",
+    "observations": 10950,
+    "reportedTotal": null,
+    "error": "NEN server failures; remaining pages require retry",
+    "limitations": [
+      "All NEN not-terminated procedures without keywords or publication-year restrictions.",
+      "Not terminated includes expired or later-stage procedures; native lifecycle verification remains required.",
+      "Pagination exhaustion has no independent record total; other Czech platforms remain separate."
     ],
     "scopeWarnings": [],
     "caps": [],
