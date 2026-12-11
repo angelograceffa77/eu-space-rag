@@ -1,41 +1,41 @@
 {
   "schemaVersion": 1,
-  "generation": "open-space-2026-12-10T10-19-30-240Z",
+  "generation": "open-space-2026-12-11T10-24-23-944Z",
   "datasetMode": "open-space-v1",
-  "asOf": "2026-12-10T10:19:30.240Z",
+  "asOf": "2026-12-11T10:24:23.944Z",
   "counts": {
-    "procurements": 172,
-    "lots": 39,
+    "procurements": 170,
+    "lots": 41,
     "sourceRecords": 234
   },
   "data": {
     "directory": "data",
-    "logicalRecords": 498,
+    "logicalRecords": 500,
     "recordTypes": {
-      "procurement": 172,
-      "lot": 39,
-      "awaiting_recheck": 53,
+      "procurement": 170,
+      "lot": 41,
+      "awaiting_recheck": 55,
       "source_record": 234
     },
     "maxPartBytes": 262144,
     "partsCatalog": {
       "format": "json-array-catalog-v1",
-      "records": 81,
+      "records": 80,
       "parts": [
         {
           "file": "metadata/data.part-00001.json",
-          "sha256": "24ed95eaf65a53efd2a1b89b07973cfb7b27263d7a5311e57cdfc58f2706e1f9",
-          "records": 81,
-          "bytes": 13375
+          "sha256": "7f4df6665671f7eca435752daa77825f368bc2bab6b94d2a1623790751d4c9e9",
+          "records": 80,
+          "bytes": 13211
         }
       ]
     }
   },
   "index": {
     "directory": "index",
-    "logicalRecords": 498,
+    "logicalRecords": 500,
     "recordTypes": {
-      "lookup": 498
+      "lookup": 500
     },
     "maxPartBytes": 262144,
     "partsCatalog": {
@@ -44,7 +44,7 @@
       "parts": [
         {
           "file": "metadata/index.part-00001.json",
-          "sha256": "a0e7b4845374230e43c0431a95e42f9bea31a4eb6eeb69f95d95de4a6c1c4df6",
+          "sha256": "4f55920e31c7a3af44d3e7aff1dd426c6767bee77c62f66ac6da427f5e2c93b5",
           "records": 1,
           "bytes": 168
         }
@@ -52,72 +52,74 @@
     }
   },
   "inputsFile": "inputs.json",
-  "inputsSha256": "eeef1130573f216a60713b7cae19b7c336ab26706fc69477c63ad13723e80e93",
+  "inputsSha256": "67e2e434245117dde3acdd5bb60ad0e8846809648ef0aaa5e73aa15352763d32",
   "summary": {
-    "openProcurements": 172,
-    "openLots": 39,
-    "awaitingRecheck": 53,
+    "openProcurements": 170,
+    "openLots": 41,
+    "awaitingRecheck": 55,
     "byBuyer": {
-      "ДЕПАРТАМЕНТ З ПИТАНЬ ОБОРОННОЇ РОБОТИ, ЦИВІЛЬНОГО ЗАХИСТУ ТА ВЗАЄМОДІЇ З ПРАВООХОРОННИМИ ОРГАНАМИ ПОЛТАВСЬКОЇ ОБЛАСНОЇ ДЕРЖАВНОЇ АДМІНІСТРАЦІЇ": 1,
       "Моршинська міська рада": 1,
-      "EOESRI / UCA / UCA-DA - UNIVERSITE CLERMONT AUVERGNE": 1,
-      "Department for Science, Innovation & Technology": 2,
+      "Université de Liège (3P)": 1,
+      "Mobiliteit en Openbare Werken, Agentschap Wegen en Verkeer": 1,
       "Ferrovial BAM Rail Systems": 1,
-      "Amt für Städtebau": 1,
       "Centre National d’Études Spatiales (CNES)": 3,
       "EUMETSAT": 1,
       "Riigiside Sihtasutus": 2,
       "Eesti Rahvusringhääling": 1,
-      "European Space Agency": 123,
+      "EOESRI / UCA / UCA-DA - UNIVERSITE CLERMONT AUVERGNE": 1,
+      "European Space Agency": 119,
       "Unknown": 1,
-      "Université de Liège (3P)": 1,
-      "Mobiliteit en Openbare Werken, Agentschap Wegen en Verkeer": 1,
+      "Department for Science, Innovation & Technology": 2,
+      "Národní lesnický institut": 2,
+      "TRL Space Systems s.r.o.": 1,
       "OBČINA KOČEVJE": 1,
+      "Amt für Städtebau": 1,
+      "Instytut Chemii Bioorganicznej Polskiej Akademii Nauk, Poznańskie Centrum Superkomputerowo-Sieciowe": 1,
       "Puolustusvoimien logistiikkalaitos": 1,
       "European Defence Agency": 1,
       "European Commission, DG DEFIS - Defence Industry and Space": 1,
+      "European Commission, DG JRC - Joint Research Centre": 2,
+      "European Union Agency for the Space Programme": 2,
+      "European Commission, DG DEFIS - Defence Industry and Space | European Union Agency for the Space Programme": 1,
       "МИНИСТЕРСТВО НА ЗЕМЕДЕЛИЕТО И ХРАНИТЕ": 1,
       "Javna ustanova NATURA VIVA": 1,
       "Department of Fisheries and Marine Research": 1,
-      "European Union Agency for the Space Programme": 2,
-      "Národní lesnický institut": 2,
       "Česká republika - Česká rozvojová agentura": 1,
       "Udenrigsministeriet": 1,
       "National Land Survey of Finland": 1,
       "Stadt Gladbeck ZVST": 1,
       "Zentrum für Telematik e.V.": 1,
       "Staatliches Bauamt Ansbach": 1,
+      "Verbandsgemeindewerke Trier-Land AöR": 1,
+      "AGL - Abwasser, Grün & Lüneburger Service GmbH": 1,
       "Athens International Airport S.A.": 1,
+      "ΕΛΛΗΝΙΚΟ ΚΤΗΜΑΤΟΛΟΓΙΟ": 1,
       "Trócaire_166765": 1,
-      "European Commission, DG JRC - Joint Research Centre": 2,
       "Rijkswaterstaat Centrale Informatievoorziening": 1,
       "Akademia Nauk Stosowanych Angelusa Silesiusa": 1,
-      "Instytut Chemii Bioorganicznej Polskiej Akademii Nauk, Poznańskie Centrum Superkomputerowo-Sieciowe": 1,
       "Uniwersytet Przyrodniczy we Wrocławiu": 1,
       "RETELE ELECTRICE ROMANIA S.A.": 1,
       "RADIOTELEVIZIJA SLOVENIJA javni zavod, Ljubljana": 1,
       "Dirección de la Sociedad de Salvamento y Seguridad Marítima": 1,
       "RAMBO AB": 1,
-      "Genève Aéroport": 1,
-      "European Commission, DG DEFIS - Defence Industry and Space | European Union Agency for the Space Programme": 1,
-      "TRL Space Systems s.r.o.": 1
+      "Genève Aéroport": 1
     },
     "byCategory": {
-      "core_space": 132,
-      "downstream_space": 57,
-      "other_space_related": 61,
+      "core_space": 131,
+      "downstream_space": 56,
+      "other_space_related": 59,
       "dual_use_space_defence": 5
     },
     "categoriesOverlap": true
   },
   "coverage": {
     "status": "partial",
-    "candidateObservations": 165906,
-    "review": 572,
+    "candidateObservations": 176448,
+    "review": 609,
     "excluded": 128,
-    "admissions": 15,
-    "discoveryInput": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\03_PROCUREMENT\\Procurement Data\\open-only\\daily-runs\\2026-12-10-1796893203562\\discovery",
-    "qualificationArchive": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\03_PROCUREMENT\\Procurement Data\\open-only\\qualification\\open-space-2026-12-10T10-19-30-240Z",
+    "admissions": 18,
+    "discoveryInput": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\03_PROCUREMENT\\Procurement Data\\open-only\\daily-runs\\2026-12-11-1796979719943\\discovery",
+    "qualificationArchive": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\03_PROCUREMENT\\Procurement Data\\open-only\\qualification\\open-space-2026-12-11T10-24-23-944Z",
     "limitations": [
       "Only fresh identity-matched, parsed open bidding evidence is admitted. Other candidates remain outside this master.",
       "National portals and restricted agency systems have documented gaps; this is not exhaustive EU coverage.",
@@ -129,24 +131,24 @@
   "reconciliation": {
     "dailyRefresh": {
       "mode": "open-space-v1",
-      "sourceManifestSha256": "bae2f491a66fdd00e04cf576721e234d7509293357d21cea45eb21945a3f0679",
+      "sourceManifestSha256": "5ab505ecb85834ad88ceddcba8ee1df8d81d7f91d720436dec5115a49ca688e3",
       "sourceCoverageCatalog": {
         "format": "json-array-catalog-v1",
         "records": 139,
         "parts": [
           {
             "file": "metadata/coverage.part-00001.json",
-            "sha256": "ffc90433e834d27d1821f222a129e0ba4574611a9d1744bce7cbc6f372ce839f",
+            "sha256": "9cf6478b47fb76e8fac982b2af58d7db94be0233d4b74b2387b68939bec250b0",
             "records": 139,
-            "bytes": 85166
+            "bytes": 85875
           }
         ]
       }
     }
   },
   "history": {
-    "newlyArchived": 1,
-    "archive": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\03_PROCUREMENT\\Procurement Data\\open-only\\historical-tenders\\open-space-2026-12-10T10-19-30-240Z\\records.jsonl",
+    "newlyArchived": 3,
+    "archive": "C:\\Users\\angel\\OneDrive\\Desktop\\knowledge\\03_PROCUREMENT\\Procurement Data\\open-only\\historical-tenders\\open-space-2026-12-11T10-24-23-944Z\\records.jsonl",
     "historicalBackfill": false
   },
   "validation": {
@@ -154,14 +156,14 @@
     "companyMatchEvidenceVerified": true,
     "openLifecycleVerified": true,
     "publicationAllowed": true,
-    "pendingPreviouslyOpen": 53,
+    "pendingPreviouslyOpen": 55,
     "awaitingRecheckPolicy": {
       "enabled": true,
       "smallListAllowance": 1,
       "policy": "User approved 3 November 2026: no numerical or percentage limit on awaiting-recheck records. Keep pending separate from verified-open, recheck daily and preserve evidence. All other integrity, relevance, freshness and publication checks remain required.",
       "unlimited": true
     },
-    "trackedPreviously": 220
+    "trackedPreviously": 225
   },
   "companyMatching": {
     "verifiedIdentityProfiles": 1,
@@ -188,8 +190,8 @@
   },
   "publication": {
     "metadataFormat": "json-array-catalog-v1",
-    "originalManifestSha256": "1597ecd437b3f663d4597110452a4b12b5ffc59b06de3c357927fed4b7756678",
-    "originalInputsSha256": "8ebbdfd0bd8e286406ce3e361814fa13b0e9f5fa131994472d53608c751f3d8b",
+    "originalManifestSha256": "552df8a076a0dcccb57e298f23e23029d94580c0454f3260e99b2a8753e5bc3e",
+    "originalInputsSha256": "c4b9b7dc72aa8afeb2fb0b060470e4d2e5926fa0ea09fc9548e269110c72843a",
     "instructions": "Read data.partsCatalog and index.partsCatalog referenced JSON arrays to obtain every part. inputsFile is a catalog of unchanged input metadata. Verify each catalog part checksum. Source records remain unchanged."
   }
 }
